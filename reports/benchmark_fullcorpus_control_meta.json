@@ -1,0 +1,24 @@
+{
+  "n_rows": 3204,
+  "pos_rate": 0.4947,
+  "feature_config": {
+    "morgan_bits": 1024,
+    "atompair_bits": 1024,
+    "topological_bits": 512,
+    "fragment_bits": 256,
+    "use_maccs": true,
+    "use_fragments": true,
+    "use_assay_context": true,
+    "use_descriptors": true,
+    "min_category_count": 5
+  },
+  "protocols": {
+    "random": 3,
+    "target": 3
+  },
+  "models": [
+    "majority",
+    "lgbm"
+  ],
+  "seed": 42
+}

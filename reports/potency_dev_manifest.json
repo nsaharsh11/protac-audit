@@ -1,0 +1,57 @@
+{
+  "kind": "potency_benchmark",
+  "seed": 42,
+  "config": {
+    "data": "data/development_potency.csv",
+    "protocols": [
+      "random",
+      "scaffold",
+      "target",
+      "publication",
+      "loto"
+    ],
+    "point_models": [
+      "mean",
+      "ridge",
+      "lgbm"
+    ],
+    "n_splits": 5,
+    "seed": 42,
+    "loto_min_rows": 10,
+    "out_prefix": "reports/potency_dev"
+  },
+  "git": {
+    "commit": "590714458d183553fac264c4ece87be9000da972",
+    "branch": "main",
+    "dirty": true,
+    "dirty_files": [
+      "rc/corpus.py",
+      "src/label_sensitivity.py",
+      "src/splits_identity.py",
+      "data/development_potency.csv",
+      "reports/potency_report_dev.json"
+    ]
+  },
+  "libraries": {
+    "python": "3.12.3",
+    "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "sklearn": "1.10.0",
+    "rdkit": "2026.09.3",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.4.1",
+    "scipy": "1.18.1"
+  },
+  "inputs": {
+    "data/development_potency.csv": "0e774890e84458c993d3128dca7428af12906a9b1a89f97915591c60069bf8d6"
+  },
+  "inputs_digest": "861692f800889e90649275b8762bf59cb3c62b9a12dcb66c3a7a9af34b4f4099",
+  "outputs": {
+    "reports/potency_dev_summary.csv": "6430265c6b60096214d330c7e0eff804c4df3c4d7f528b4798d198771c01365b"
+  },
+  "metrics": {},
+  "notes": null,
+  "started_at": 1797767905.7851622,
+  "duration_sec": 1522.38
+}

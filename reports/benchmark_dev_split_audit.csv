@@ -1,0 +1,7 @@
+protocol,fold,n_train,n_test,test_pos_rate,frac_test_smiles_in_train,frac_test_scaffold_in_train,frac_test_warhead_in_train,frac_test_target_in_train,frac_test_cellline_in_train,frac_test_doi_in_train
+random,random_fold0,1815,908,0.4945,0.3733,0.4526,0.9228,0.9792,0.97,0.9482
+random,random_fold1,1815,908,0.4945,0.3579,0.4207,0.9439,0.9839,0.9744,0.958
+random,random_fold2,1816,907,0.495,0.3451,0.4168,0.9298,0.9884,0.9723,0.9614
+target,target_fold0,1815,908,0.5584,0.261,0.2643,0.2981,0.0,0.6513,0.3197
+target,target_fold1,1815,908,0.3524,0.25,0.2709,0.4009,0.0,0.6221,0.3403
+target,target_fold2,1816,907,0.5733,0.2624,0.2646,0.2746,0.0,0.7249,0.3061

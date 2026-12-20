@@ -1,0 +1,29 @@
+{
+  "raw_rows": 9380,
+  "final_rows": 2657,
+  "positives": 1232,
+  "negatives": 1425,
+  "pos_rate": 0.4637,
+  "unique_compounds": 2127,
+  "unique_scaffolds": 1977,
+  "unique_targets": 148,
+  "unique_e3": 11,
+  "unique_cell_lines": 177,
+  "unique_dois": 359,
+  "cell_line_coverage": 0.9763,
+  "treatment_hours_coverage": 0.7121,
+  "fragment_coverage": 0.3511,
+  "label_source_counts": {
+    "percent_degradation": 894,
+    "dc50+dmax": 796,
+    "dc50_only": 671,
+    "dc50_greater_than": 233,
+    "dmax_only": 63
+  },
+  "thresholds": {
+    "dc50_nm": 100.0,
+    "dmax_pct": 60.0,
+    "pct_active": 70.0,
+    "pct_inactive": 30.0
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "baseline": "SE(3)-PROTACs",
+  "source": "https://github.com/drugparadigm/SE3-protacs",
+  "repo_path": "/mnt/e/Protac/SE3KHUB2/SE3-protacs",
+  "reproduction_status": "ok",
+  "claimed_by_authors": {
+    "readme_reports_no_metrics": true,
+    "note": "The repository README and the vendored source report no numeric performance for the shipped checkpoint, and no paper numbers were available offline. The checkpoint's own stored validation AUROC is reported under 'model' below; it is the only author-produced number available here."
+  },
+  "upstream_source_check": {
+    "upstream_file": "/mnt/e/Protac/SE3KHUB2/SE3-protacs/dataset.py",
+    "mol2graph": {
+      "upstream_found": true,
+      "token_identical": true,
+      "n_tokens_upstream": 348,
+      "n_tokens_ours": 348
+    },
+    "collater": {
+      "upstream_found": true,
+      "token_identical": true,
+      "n_tokens_upstream": 172,
+      "n_tokens_ours": 172
+    }
+  },
+  "model": {
+    "checkpoint": "/mnt/e/Protac/SE3KHUB2/SE3-protacs/model/SE(3)-PROTACs.pt",
+    "checkpoint_keys": [
+      "epoch",
+      "optimizer_state_dict",
+      "val_auroc"
+    ],
+    "checkpoint_epoch": 90,
+    "checkpoint_val_auroc": 0.8982959447799825,
+    "n_parameters": 21016706
+  },
+  "eval_sets": {
+    "published": {
+      "eval_set": "published",
+      "note": "rows of data/test.csv: the held-out tenth of the random 80/10/10 split that main.py actually trains against, i.e. the set the shipped checkpoint was selected on.",
+      "n_rows": 198,
+      "pos_rate": 0.4192,
+      "contamination": {
+        "checkpoint_train_files": [
+          "data/train.csv",
+          "data/val.csv"
+        ],
+        "n_eval": 198,
+        "frac_compound_ids_in_checkpoint_train": 0.4091,
+        "n_exact_rows_in_checkpoint_train": 16
+      },
+      "status": "ok",
+      "predictions_csv": "reports/se3_protacs_preds_published.csv",
+      "metrics": {
+        "overall": {
+          "n": 198,
+          "pos_rate": 0.41919191919191917,
+          "auroc": 0.874174960712415,
+          "auprc": 0.832447410864158,
+          "mcc": 0.6254902757073485,
+          "balanced_accuracy": 0.8116291251964379,
+          "f1": 0.7804878048780488,
+          "accuracy": 0.8181818181818182,
+          "confusion_matrix": {
+            "tn": 98,
+            "fp": 17,
+            "fn": 19,
+            "tp": 64
+          }
+        },
+        "by_piden_bin": {
+          "25-60": {
+            "n": 4,
+            "pos_rate": 0.0,
+            "auroc": null,
+            "auprc": null,
+            "mcc": null,
+            "balanced_accuracy": null,
+            "f1": null,
+            "accuracy": 0.75,
+            "confusion_matrix": {
+              "tn": 3,
+              "fp": 1,
+              "fn": 0,
+              "tp": 0
+            }
+          },
+          "60-90": {
+            "n": 13,
+            "pos_rate": 0.46153846153846156,
+            "auroc": 0.8333333333333333,
+            "auprc": 0.9102564102564102,
+            "mcc": 0.6904761904761905,
+            "balanced_accuracy": 0.8452380952380952,
+            "f1": 0.8333333333333334,
+            "accuracy": 0.8461538461538461,
+            "confusion_matrix": {
+              "tn": 6,
+              "fp": 1,
+              "fn": 1,
+              "tp": 5
+            }
+          },
+          "90-100": {
+            "n": 20,
+            "pos_rate": 0.65,
+            "auroc": 0.7362637362637363,
+            "auprc": 0.8839395197694792,
+            "mcc": 0.34065934065934067,
+            "balanced_accuracy": 0.6703296703296704,
+            "f1": 0.7692307692307693,
+            "accuracy": 0.7,
+            "confusion_matrix": {
+              "tn": 4,
+              "fp": 3,
+              "fn": 3,
+              "tp": 10
+            }
+          },
+          "no-hit": {
+            "n": 161,
+            "pos_rate": 0.39751552795031053,
+            "auroc": 0.8991623711340205,
+            "auprc": 0.8402962181676952,
+            "mcc": 0.6475712422707813,
+            "balanced_accuracy": 0.8209568298969072,
+            "f1": 0.784,
+            "accuracy": 0.8322981366459627,
+            "confusion_matrix": {
+              "tn": 85,
+              "fp": 12,
+              "fn": 15,
+              "tp": 49
+            }
+          }
+        }
+      }
+    },
+    "identity": {
+      "eval_set": "identity",
+      "note": "rows of 1979_samples.csv with split=='test': the sequence-identity-aware split. The shipped checkpoint was NOT trained against this split -- see 'contamination'.",
+      "n_rows": 128,
+      "pos_rate": 0.5,
+      "contamination": {
+        "checkpoint_train_files": [
+          "data/train.csv",
+          "data/val.csv"
+        ],
+        "n_eval": 128,
+        "frac_compound_ids_in_checkpoint_train": 0.9453,
+        "n_exact_rows_in_checkpoint_train": 114
+      },
+      "status": "ok",
+      "predictions_csv": "reports/se3_protacs_preds_identity.csv",
+      "metrics": {
+        "overall": {
+          "n": 128,
+          "pos_rate": 0.5,
+          "auroc": 0.947265625,
+          "auprc": 0.9561807403433193,
+          "mcc": 0.6878359394287946,
+          "balanced_accuracy": 0.84375,
+          "f1": 0.8461538461538461,
+          "accuracy": 0.84375,
+          "confusion_matrix": {
+            "tn": 53,
+            "fp": 11,
+            "fn": 9,
+            "tp": 55
+          }
+        },
+        "by_piden_bin": {
+          "25-60": {
+            "n": 49,
+            "pos_rate": 0.32653061224489793,
+            "auroc": 0.9791666666666667,
+            "auprc": 0.9624255952380952,
+            "mcc": 0.8040302522073697,
+            "balanced_accuracy": 0.9242424242424243,
+            "f1": 0.8648648648648649,
+            "accuracy": 0.8979591836734694,
+            "confusion_matrix": {
+              "tn": 28,
+              "fp": 5,
+              "fn": 0,
+              "tp": 16
+            }
+          },
+          "60-90": {
+            "n": 34,
+            "pos_rate": 0.6176470588235294,
+            "auroc": 0.8827838827838828,
+            "auprc": 0.937131313769245,
+            "mcc": 0.5810872031479765,
+            "balanced_accuracy": 0.7857142857142857,
+            "f1": 0.7272727272727273,
+            "accuracy": 0.7352941176470589,
+            "confusion_matrix": {
+              "tn": 13,
+              "fp": 0,
+              "fn": 9,
+              "tp": 12
+            }
+          },
+          "90-100": {
+            "n": 26,
+            "pos_rate": 0.38461538461538464,
+            "auroc": 1.0,
+            "auprc": 1.0,
+            "mcc": 0.625,
+            "balanced_accuracy": 0.8125,
+            "f1": 0.7692307692307693,
+            "accuracy": 0.7692307692307693,
+            "confusion_matrix": {
+              "tn": 10,
+              "fp": 6,
+              "fn": 0,
+              "tp": 10
+            }
+          },
+          "no-hit": {
+            "n": 19,
+            "pos_rate": 0.8947368421052632,
+            "auroc": 1.0,
+            "auprc": 1.0,
+            "mcc": 1.0,
+            "balanced_accuracy": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0,
+            "confusion_matrix": {
+              "tn": 2,
+              "fp": 0,
+              "fn": 0,
+              "tp": 17
+            }
+          }
+        }
+      }
+    }
+  }
+}

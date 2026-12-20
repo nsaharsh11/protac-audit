@@ -1,0 +1,38 @@
+﻿2026-12-20 12:41:57,473 [INFO] 1773 rows with a usable DC50 (1552 exact)
+2026-12-20 12:41:57,485 [INFO] loto: 41 eligible targets of 135 (min 10 rows each)
+2026-12-20 12:41:57,485 [INFO] protocol loto         -> 41 folds
+2026-12-20 12:41:57,586 [INFO] reproduction check: {'checked': True, 'aft_censored': {'folds_compared': 40, 'max_abs_diff': 0.0, 'mean_ref': 0.37369438502425123, 'mean_mine': 0.37369438502425123}, 'point_lgbm': {'folds_compared': 40, 'max_abs_diff': 0.0, 'mean_ref': 0.3448537876986693, 'mean_mine': 0.3448537876986693}}
+2026-12-20 12:42:42,739 [INFO] wrote reports/applicability.json / _rows.csv / _folds.csv
+
+--- aft_censored: mean LOTO Spearman after declining least-similar targets ---
+  decline  0%  kept 40  mean +0.374  random-decline +0.374 [+0.374,+0.374]  neg 6
+  decline 10%  kept 36  mean +0.426  random-decline +0.374 [+0.333,+0.423]  neg 3
+  decline 20%  kept 32  mean +0.444  random-decline +0.374 [+0.307,+0.444]  neg 3
+  decline 30%  kept 28  mean +0.495  random-decline +0.372 [+0.284,+0.459]  neg 2
+  decline 40%  kept 24  mean +0.542  random-decline +0.372 [+0.263,+0.478]  neg 2
+  decline 50%  kept 20  mean +0.594  random-decline +0.373 [+0.241,+0.502]  neg 1
+  target similarity vs target Spearman: rho=+0.688 p=0.000 (n=40)
+--- point_lgbm: mean LOTO Spearman after declining least-similar targets ---
+  decline  0%  kept 40  mean +0.345  random-decline +0.345 [+0.345,+0.345]  neg 9
+  decline 10%  kept 36  mean +0.388  random-decline +0.345 [+0.302,+0.394]  neg 6
+  decline 20%  kept 32  mean +0.389  random-decline +0.345 [+0.277,+0.413]  neg 6
+  decline 30%  kept 28  mean +0.452  random-decline +0.343 [+0.255,+0.431]  neg 4
+  decline 40%  kept 24  mean +0.473  random-decline +0.343 [+0.232,+0.456]  neg 3
+  decline 50%  kept 20  mean +0.550  random-decline +0.346 [+0.209,+0.480]  neg 2
+  target similarity vs target Spearman: rho=+0.561 p=0.000 (n=40)
+
+identical compound in train: 378 rows (27.3%), 25 targets (14 majority-identical)
+--- aft_censored, identical-compound rows removed (1009 rows, 28 targets): mean +0.207; similarity vs Spearman rho=+0.407 p=0.032
+  decline  0%  kept 28  mean +0.207  random [+0.207,+0.207]
+  decline 10%  kept 25  mean +0.243  random [+0.163,+0.259]
+  decline 20%  kept 22  mean +0.259  random [+0.137,+0.283]
+  decline 30%  kept 20  mean +0.254  random [+0.121,+0.296]
+  decline 40%  kept 17  mean +0.283  random [+0.096,+0.322]
+  decline 50%  kept 14  mean +0.293  random [+0.072,+0.346]
+--- point_lgbm, identical-compound rows removed (1009 rows, 28 targets): mean +0.153; similarity vs Spearman rho=+0.051 p=0.795
+  decline  0%  kept 28  mean +0.153  random [+0.153,+0.153]
+  decline 10%  kept 25  mean +0.176  random [+0.106,+0.200]
+  decline 20%  kept 22  mean +0.167  random [+0.084,+0.222]
+  decline 30%  kept 20  mean +0.149  random [+0.070,+0.242]
+  decline 40%  kept 17  mean +0.168  random [+0.045,+0.267]
+  decline 50%  kept 14  mean +0.144  random [+0.020,+0.294]

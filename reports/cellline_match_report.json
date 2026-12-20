@@ -1,0 +1,1400 @@
+{
+  "depmap_release": "DepMap Public 24Q2 (figshare 25880521)",
+  "expression_matrix": "OmicsExpressionProteinCodingGenesTPMLogp1.csv",
+  "expression_units": "log2(TPM+1), protein-coding genes",
+  "n_rows_total": 2657,
+  "cell_lines": {
+    "n_distinct_named": 177,
+    "n_matched_to_depmap": 135,
+    "n_matched_with_expression": 128,
+    "n_unmatched": 42,
+    "match_rate_cell_lines": 0.7627,
+    "match_rate_cell_lines_with_expression": 0.7232
+  },
+  "rows": {
+    "n_rows_with_cell_line": 2594,
+    "n_rows_without_cell_line": 63,
+    "n_rows_matched_cell_line": 2303,
+    "n_rows_unmatched_cell_line": 291,
+    "match_rate_rows": 0.8878
+  },
+  "expression_coverage": {
+    "expr_target_present": 2131,
+    "expr_target_missing": 526,
+    "expr_target_coverage": 0.802,
+    "expr_e3_present": 2249,
+    "expr_e3_missing": 408,
+    "expr_e3_coverage": 0.8464,
+    "both_present": 2130
+  },
+  "e3_gene_mapping": {
+    "CRBN": "CRBN",
+    "VHL": "VHL",
+    "CIAP1": "BIRC2",
+    "IAP": "BIRC2",
+    "MDM2": "MDM2",
+    "XIAP": "XIAP",
+    "KEAP1": "KEAP1",
+    "FEM1B": "FEM1B",
+    "DCAF1": "DCAF1",
+    "UBR BOX": null,
+    "DCAF16": "DCAF16"
+  },
+  "e3_label_counts": {
+    "CRBN": 1572,
+    "VHL": 976,
+    "CIAP1": 39,
+    "IAP": 22,
+    "MDM2": 15,
+    "XIAP": 15,
+    "KEAP1": 8,
+    "FEM1B": 6,
+    "DCAF1": 2,
+    "UBR BOX": 1,
+    "DCAF16": 1
+  },
+  "unresolved_target_accessions": [],
+  "unmatched_reason_counts": {
+    "no DepMap Public 24Q2 model with this name": 13,
+    "engineered/reporter line with no DepMap model (HEK293 family, SRD-15, etc.)": 10,
+    "non-human line; DepMap Public is human-only": 11,
+    "not a cell line (tissue / primary culture / disease label)": 7,
+    "no parseable cell-line name": 1
+  },
+  "unmatched_cell_lines": [
+    {
+      "raw": "HEK293",
+      "normalised": "HEK293",
+      "n_rows": 94,
+      "reason": "engineered/reporter line with no DepMap model (HEK293 family, SRD-15, etc.)"
+    },
+    {
+      "raw": "SRD15",
+      "normalised": "SRD15",
+      "n_rows": 39,
+      "reason": "engineered/reporter line with no DepMap model (HEK293 family, SRD-15, etc.)"
+    },
+    {
+      "raw": "HEK293T",
+      "normalised": "HEK293T",
+      "n_rows": 37,
+      "reason": "engineered/reporter line with no DepMap model (HEK293 family, SRD-15, etc.)"
+    },
+    {
+      "raw": "MGC803",
+      "normalised": "MGC803",
+      "n_rows": 27,
+      "reason": "no DepMap Public 24Q2 model with this name"
+    },
+    {
+      "raw": "293T",
+      "normalised": "HEK293T",
+      "n_rows": 16,
+      "reason": "engineered/reporter line with no DepMap model (HEK293 family, SRD-15, etc.)"
+    },
+    {
+      "raw": "BA",
+      "normalised": "BA",
+      "n_rows": 13,
+      "reason": "non-human line; DepMap Public is human-only"
+    },
+    {
+      "raw": "TMD8",
+      "normalised": "TMD8",
+      "n_rows": 7,
+      "reason": "no DepMap Public 24Q2 model with this name"
+    },
+    {
+      "raw": "HEK293A",
+      "normalised": "HEK293A",
+      "n_rows": 6,
+      "reason": "engineered/reporter line with no DepMap model (HEK293 family, SRD-15, etc.)"
+    },
+    {
+      "raw": "KOPT-K1",
+      "normalised": "KOPTK1",
+      "n_rows": 5,
+      "reason": "no DepMap Public 24Q2 model with this name"
+    },
+    {
+      "raw": "4T1",
+      "normalised": "4T1",
+      "n_rows": 4,
+      "reason": "non-human line; DepMap Public is human-only"
+    },
+    {
+      "raw": "KU182",
+      "normalised": "KU182",
+      "n_rows": 4,
+      "reason": "no DepMap Public 24Q2 model with this name"
+    },
+    {
+      "raw": "B16F10",
+      "normalised": "B16F10",
+      "n_rows": 3,
+      "reason": "non-human line; DepMap Public is human-only"
+    },
+    {
+      "raw": "MPRO-EGFP STABLE",
+      "normalised": "MPRO",
+      "n_rows": 3,
+      "reason": "non-human line; DepMap Public is human-only"
+    },
+    {
+      "raw": "PDX SJBALL020589",
+      "normalised": "",
+      "n_rows": 2,
+      "reason": "no parseable cell-line name"
+    },
+    {
+      "raw": "PBMC",
+      "normalised": "PBMC",
+      "n_rows": 2,
+      "reason": "not a cell line (tissue / primary culture / disease label)"
+    },
+    {
+      "raw": "HPBMC",
+      "normalised": "HPBMC",
+      "n_rows": 2,
+      "reason": "not a cell line (tissue / primary culture / disease label)"
+    },
+    {
+      "raw": "HD-MB03",
+      "normalised": "HDMB03",
+      "n_rows": 2,
+      "reason": "no DepMap Public 24Q2 model with this name"
+    },
+    {
+      "raw": "HEK293-HTAU",
+      "normalised": "HEK293",
+      "n_rows": 1,
+      "reason": "engineered/reporter line with no DepMap model (HEK293 family, SRD-15, etc.)"
+    },
+    {
+      "raw": "BAF3 FLT3-ITD",
+      "normalised": "BAF3",
+      "n_rows": 1,
+      "reason": "non-human line; DepMap Public is human-only"
+    },
+    {
+      "raw": "H293T",
+      "normalised": "HEK293T",
+      "n_rows": 1,
+      "reason": "engineered/reporter line with no DepMap model (HEK293 family, SRD-15, etc.)"
+    },
+    {
+      "raw": "BEL-7402",
+      "normalised": "BEL7402",
+      "n_rows": 1,
+      "reason": "no DepMap Public 24Q2 model with this name"
+    },
+    {
+      "raw": "NIH-3T3",
+      "normalised": "NIH3T3",
+      "n_rows": 1,
+      "reason": "non-human line; DepMap Public is human-only"
+    },
+    {
+      "raw": "WI38",
+      "normalised": "WI38",
+      "n_rows": 1,
+      "reason": "no DepMap Public 24Q2 model with this name"
+    },
+    {
+      "raw": "AML12",
+      "normalised": "AML12",
+      "n_rows": 1,
+      "reason": "non-human line; DepMap Public is human-only"
+    },
+    {
+      "raw": "BMDM",
+      "normalised": "BMDM",
+      "n_rows": 1,
+      "reason": "not a cell line (tissue / primary culture / disease label)"
+    },
+    {
+      "raw": "SK-MEL-246",
+      "normalised": "SKMEL246",
+      "n_rows": 1,
+      "reason": "no DepMap Public 24Q2 model with this name"
+    },
+    {
+      "raw": "KOPN49",
+      "normalised": "KOPN49",
+      "n_rows": 1,
+      "reason": "no DepMap Public 24Q2 model with this name"
+    },
+    {
+      "raw": "PRIMARY SERTOLI",
+      "normalised": "PRIMARYSERTOLI",
+      "n_rows": 1,
+      "reason": "not a cell line (tissue / primary culture / disease label)"
+    },
+    {
+      "raw": "TM3",
+      "normalised": "TM3",
+      "n_rows": 1,
+      "reason": "non-human line; DepMap Public is human-only"
+    },
+    {
+      "raw": "EGFR",
+      "normalised": "EGFR",
+      "n_rows": 1,
+      "reason": "not a cell line (tissue / primary culture / disease label)"
+    },
+    {
+      "raw": "TMD-8",
+      "normalised": "TMD8",
+      "n_rows": 1,
+      "reason": "no DepMap Public 24Q2 model with this name"
+    },
+    {
+      "raw": "HEI-OC1",
+      "normalised": "HEIOC1",
+      "n_rows": 1,
+      "reason": "non-human line; DepMap Public is human-only"
+    },
+    {
+      "raw": "231MFP",
+      "normalised": "231MFP",
+      "n_rows": 1,
+      "reason": "engineered/reporter line with no DepMap model (HEK293 family, SRD-15, etc.)"
+    },
+    {
+      "raw": "HUMAN DERMAL PAPILLA",
+      "normalised": "DERMALPAPILLA",
+      "n_rows": 1,
+      "reason": "not a cell line (tissue / primary culture / disease label)"
+    },
+    {
+      "raw": "RAW 264.7",
+      "normalised": "RAW2647",
+      "n_rows": 1,
+      "reason": "non-human line; DepMap Public is human-only"
+    },
+    {
+      "raw": "XLA",
+      "normalised": "XLA",
+      "n_rows": 1,
+      "reason": "non-human line; DepMap Public is human-only"
+    },
+    {
+      "raw": "HBL-1",
+      "normalised": "HBL1",
+      "n_rows": 1,
+      "reason": "no DepMap Public 24Q2 model with this name"
+    },
+    {
+      "raw": "L-O2",
+      "normalised": "LO2",
+      "n_rows": 1,
+      "reason": "no DepMap Public 24Q2 model with this name"
+    },
+    {
+      "raw": "SNCA OE-PFF SEEDING HEK293T",
+      "normalised": "HEK293T",
+      "n_rows": 1,
+      "reason": "engineered/reporter line with no DepMap model (HEK293 family, SRD-15, etc.)"
+    },
+    {
+      "raw": "293FT",
+      "normalised": "HEK293T",
+      "n_rows": 1,
+      "reason": "engineered/reporter line with no DepMap model (HEK293 family, SRD-15, etc.)"
+    },
+    {
+      "raw": "PANC TU-I",
+      "normalised": "PANCTUI",
+      "n_rows": 1,
+      "reason": "no DepMap Public 24Q2 model with this name"
+    },
+    {
+      "raw": "ER-POSITIVE BREAST CANCER",
+      "normalised": "ERPOSITIVE",
+      "n_rows": 1,
+      "reason": "not a cell line (tissue / primary culture / disease label)"
+    }
+  ],
+  "matched_cell_lines": [
+    {
+      "raw": "VCAP",
+      "normalised": "VCAP",
+      "n_rows": 159,
+      "depmap_id": "ACH-000115",
+      "depmap_name": "VCAP",
+      "has_expression": true
+    },
+    {
+      "raw": "MM.1S",
+      "normalised": "MM1S",
+      "n_rows": 131,
+      "depmap_id": "ACH-000763",
+      "depmap_name": "MM1S",
+      "has_expression": true
+    },
+    {
+      "raw": "MCF-7",
+      "normalised": "MCF7",
+      "n_rows": 130,
+      "depmap_id": "ACH-000019",
+      "depmap_name": "MCF7",
+      "has_expression": true
+    },
+    {
+      "raw": "K562",
+      "normalised": "K562",
+      "n_rows": 110,
+      "depmap_id": "ACH-000551",
+      "depmap_name": "K562",
+      "has_expression": true
+    },
+    {
+      "raw": "A549",
+      "normalised": "A549",
+      "n_rows": 102,
+      "depmap_id": "ACH-000681",
+      "depmap_name": "A549",
+      "has_expression": true
+    },
+    {
+      "raw": "LNCAP",
+      "normalised": "LNCAPCLONEFGC",
+      "n_rows": 88,
+      "depmap_id": "ACH-000977",
+      "depmap_name": "LNCAPCLONEFGC",
+      "has_expression": true
+    },
+    {
+      "raw": "MDA-MB-231",
+      "normalised": "MDAMB231",
+      "n_rows": 88,
+      "depmap_id": "ACH-000768",
+      "depmap_name": "MDAMB231",
+      "has_expression": true
+    },
+    {
+      "raw": "U87",
+      "normalised": "U87MG",
+      "n_rows": 86,
+      "depmap_id": "ACH-000075",
+      "depmap_name": "U87MG",
+      "has_expression": true
+    },
+    {
+      "raw": "JURKAT",
+      "normalised": "JURKAT",
+      "n_rows": 81,
+      "depmap_id": "ACH-000995",
+      "depmap_name": "JURKAT",
+      "has_expression": true
+    },
+    {
+      "raw": "A375",
+      "normalised": "A375",
+      "n_rows": 61,
+      "depmap_id": "ACH-000219",
+      "depmap_name": "A375",
+      "has_expression": true
+    },
+    {
+      "raw": "RAMOS",
+      "normalised": "RAMOS",
+      "n_rows": 53,
+      "depmap_id": "ACH-001636",
+      "depmap_name": "RAMOS",
+      "has_expression": true
+    },
+    {
+      "raw": "RS4;11",
+      "normalised": "RS411",
+      "n_rows": 51,
+      "depmap_id": "ACH-000874",
+      "depmap_name": "RS411",
+      "has_expression": true
+    },
+    {
+      "raw": "HCT116",
+      "normalised": "HCT116",
+      "n_rows": 51,
+      "depmap_id": "ACH-000971",
+      "depmap_name": "HCT116",
+      "has_expression": true
+    },
+    {
+      "raw": "HELA",
+      "normalised": "HELA",
+      "n_rows": 47,
+      "depmap_id": "ACH-001086",
+      "depmap_name": "HELA",
+      "has_expression": true
+    },
+    {
+      "raw": "SKNO1",
+      "normalised": "SKNO1",
+      "n_rows": 43,
+      "depmap_id": "ACH-001656",
+      "depmap_name": "SKNO1",
+      "has_expression": true
+    },
+    {
+      "raw": "H1975",
+      "normalised": "NCIH1975",
+      "n_rows": 37,
+      "depmap_id": "ACH-000587",
+      "depmap_name": "NCIH1975",
+      "has_expression": true
+    },
+    {
+      "raw": "SW1573",
+      "normalised": "SW1573",
+      "n_rows": 32,
+      "depmap_id": "ACH-000677",
+      "depmap_name": "SW1573",
+      "has_expression": true
+    },
+    {
+      "raw": "DA-MB-231",
+      "normalised": "MDAMB231",
+      "n_rows": 31,
+      "depmap_id": "ACH-000768",
+      "depmap_name": "MDAMB231",
+      "has_expression": true
+    },
+    {
+      "raw": "NCI-H358",
+      "normalised": "NCIH358",
+      "n_rows": 30,
+      "depmap_id": "ACH-000860",
+      "depmap_name": "NCIH358",
+      "has_expression": true
+    },
+    {
+      "raw": "U251",
+      "normalised": "U251MG",
+      "n_rows": 30,
+      "depmap_id": "ACH-000232",
+      "depmap_name": "U251MG",
+      "has_expression": true
+    },
+    {
+      "raw": "MV4;11",
+      "normalised": "MV411",
+      "n_rows": 25,
+      "depmap_id": "ACH-000045",
+      "depmap_name": "MV411",
+      "has_expression": true
+    },
+    {
+      "raw": "HT1080",
+      "normalised": "HT1080",
+      "n_rows": 25,
+      "depmap_id": "ACH-000054",
+      "depmap_name": "HT1080",
+      "has_expression": true
+    },
+    {
+      "raw": "MOLM-16",
+      "normalised": "MOLM16",
+      "n_rows": 24,
+      "depmap_id": "ACH-000369",
+      "depmap_name": "MOLM16",
+      "has_expression": true
+    },
+    {
+      "raw": "A2780",
+      "normalised": "A2780",
+      "n_rows": 24,
+      "depmap_id": "ACH-000657",
+      "depmap_name": "A2780",
+      "has_expression": true
+    },
+    {
+      "raw": "MV4-11",
+      "normalised": "MV411",
+      "n_rows": 22,
+      "depmap_id": "ACH-000045",
+      "depmap_name": "MV411",
+      "has_expression": true
+    },
+    {
+      "raw": "SH-SY5Y",
+      "normalised": "SHSY5Y",
+      "n_rows": 22,
+      "depmap_id": "ACH-001188",
+      "depmap_name": "SHSY5Y",
+      "has_expression": true
+    },
+    {
+      "raw": "22RV1",
+      "normalised": "22RV1",
+      "n_rows": 21,
+      "depmap_id": "ACH-000956",
+      "depmap_name": "22RV1",
+      "has_expression": true
+    },
+    {
+      "raw": "HCT-116",
+      "normalised": "HCT116",
+      "n_rows": 21,
+      "depmap_id": "ACH-000971",
+      "depmap_name": "HCT116",
+      "has_expression": true
+    },
+    {
+      "raw": "DB",
+      "normalised": "DB",
+      "n_rows": 20,
+      "depmap_id": "ACH-000334",
+      "depmap_name": "DB",
+      "has_expression": true
+    },
+    {
+      "raw": "KYSE520",
+      "normalised": "KYSE520",
+      "n_rows": 20,
+      "depmap_id": "ACH-000637",
+      "depmap_name": "KYSE520",
+      "has_expression": true
+    },
+    {
+      "raw": "JEKO-1",
+      "normalised": "JEKO1",
+      "n_rows": 20,
+      "depmap_id": "ACH-000357",
+      "depmap_name": "JEKO1",
+      "has_expression": true
+    },
+    {
+      "raw": "THP-1",
+      "normalised": "THP1",
+      "n_rows": 18,
+      "depmap_id": "ACH-000146",
+      "depmap_name": "THP1",
+      "has_expression": true
+    },
+    {
+      "raw": "SK-MEL-28",
+      "normalised": "SKMEL28",
+      "n_rows": 18,
+      "depmap_id": "ACH-000615",
+      "depmap_name": "SKMEL28",
+      "has_expression": true
+    },
+    {
+      "raw": "NCI-H1703",
+      "normalised": "NCIH1703",
+      "n_rows": 18,
+      "depmap_id": "ACH-000747",
+      "depmap_name": "NCIH1703",
+      "has_expression": true
+    },
+    {
+      "raw": "MOLT4",
+      "normalised": "MOLT4",
+      "n_rows": 17,
+      "depmap_id": "ACH-001127",
+      "depmap_name": "MOLT4",
+      "has_expression": false
+    },
+    {
+      "raw": "U937",
+      "normalised": "U937",
+      "n_rows": 17,
+      "depmap_id": "ACH-000406",
+      "depmap_name": "U937",
+      "has_expression": true
+    },
+    {
+      "raw": "ASPC-1",
+      "normalised": "ASPC1",
+      "n_rows": 16,
+      "depmap_id": "ACH-000222",
+      "depmap_name": "ASPC1",
+      "has_expression": true
+    },
+    {
+      "raw": "A431",
+      "normalised": "A431",
+      "n_rows": 16,
+      "depmap_id": "ACH-001328",
+      "depmap_name": "A431",
+      "has_expression": true
+    },
+    {
+      "raw": "COLO-205",
+      "normalised": "COLO205",
+      "n_rows": 16,
+      "depmap_id": "ACH-001039",
+      "depmap_name": "COLO205",
+      "has_expression": false
+    },
+    {
+      "raw": "NAMALWA",
+      "normalised": "NAMALWA",
+      "n_rows": 16,
+      "depmap_id": "ACH-000944",
+      "depmap_name": "NAMALWA",
+      "has_expression": true
+    },
+    {
+      "raw": "RAJI",
+      "normalised": "RAJI",
+      "n_rows": 16,
+      "depmap_id": "ACH-000654",
+      "depmap_name": "RAJI",
+      "has_expression": true
+    },
+    {
+      "raw": "HCC827",
+      "normalised": "HCC827",
+      "n_rows": 15,
+      "depmap_id": "ACH-000012",
+      "depmap_name": "HCC827",
+      "has_expression": true
+    },
+    {
+      "raw": "SR",
+      "normalised": "SR786",
+      "n_rows": 15,
+      "depmap_id": "ACH-000338",
+      "depmap_name": "SR786",
+      "has_expression": true
+    },
+    {
+      "raw": "MCF7",
+      "normalised": "MCF7",
+      "n_rows": 15,
+      "depmap_id": "ACH-000019",
+      "depmap_name": "MCF7",
+      "has_expression": true
+    },
+    {
+      "raw": "SW620",
+      "normalised": "SW620",
+      "n_rows": 15,
+      "depmap_id": "ACH-000651",
+      "depmap_name": "SW620",
+      "has_expression": true
+    },
+    {
+      "raw": "PC3-S1",
+      "normalised": "PC3",
+      "n_rows": 14,
+      "depmap_id": "ACH-000090",
+      "depmap_name": "PC3",
+      "has_expression": true
+    },
+    {
+      "raw": "HGC-27",
+      "normalised": "HGC27",
+      "n_rows": 14,
+      "depmap_id": "ACH-000847",
+      "depmap_name": "HGC27",
+      "has_expression": true
+    },
+    {
+      "raw": "RKO",
+      "normalised": "RKO",
+      "n_rows": 14,
+      "depmap_id": "ACH-000943",
+      "depmap_name": "RKO",
+      "has_expression": true
+    },
+    {
+      "raw": "KU812 CML",
+      "normalised": "KU812",
+      "n_rows": 13,
+      "depmap_id": "ACH-000074",
+      "depmap_name": "KU812",
+      "has_expression": true
+    },
+    {
+      "raw": "MINO",
+      "normalised": "MINO",
+      "n_rows": 12,
+      "depmap_id": "ACH-000220",
+      "depmap_name": "MINO",
+      "has_expression": true
+    },
+    {
+      "raw": "MOLT-4",
+      "normalised": "MOLT4",
+      "n_rows": 12,
+      "depmap_id": "ACH-001127",
+      "depmap_name": "MOLT4",
+      "has_expression": false
+    },
+    {
+      "raw": "MOLM-13",
+      "normalised": "MOLM13",
+      "n_rows": 12,
+      "depmap_id": "ACH-000362",
+      "depmap_name": "MOLM13",
+      "has_expression": true
+    },
+    {
+      "raw": "KM12",
+      "normalised": "KM12",
+      "n_rows": 11,
+      "depmap_id": "ACH-000969",
+      "depmap_name": "KM12",
+      "has_expression": true
+    },
+    {
+      "raw": "THP1",
+      "normalised": "THP1",
+      "n_rows": 10,
+      "depmap_id": "ACH-000146",
+      "depmap_name": "THP1",
+      "has_expression": true
+    },
+    {
+      "raw": "MM1S",
+      "normalised": "MM1S",
+      "n_rows": 10,
+      "depmap_id": "ACH-000763",
+      "depmap_name": "MM1S",
+      "has_expression": true
+    },
+    {
+      "raw": "H358",
+      "normalised": "NCIH358",
+      "n_rows": 10,
+      "depmap_id": "ACH-000860",
+      "depmap_name": "NCIH358",
+      "has_expression": true
+    },
+    {
+      "raw": "HT29",
+      "normalised": "HT29",
+      "n_rows": 10,
+      "depmap_id": "ACH-000552",
+      "depmap_name": "HT29",
+      "has_expression": true
+    },
+    {
+      "raw": "NCI-H661",
+      "normalised": "NCIH661",
+      "n_rows": 10,
+      "depmap_id": "ACH-000853",
+      "depmap_name": "NCIH661",
+      "has_expression": true
+    },
+    {
+      "raw": "H3122",
+      "normalised": "NCIH3122",
+      "n_rows": 9,
+      "depmap_id": "ACH-000337",
+      "depmap_name": "NCIH3122",
+      "has_expression": true
+    },
+    {
+      "raw": "PC3",
+      "normalised": "PC3",
+      "n_rows": 9,
+      "depmap_id": "ACH-000090",
+      "depmap_name": "PC3",
+      "has_expression": true
+    },
+    {
+      "raw": "SW480",
+      "normalised": "SW480",
+      "n_rows": 9,
+      "depmap_id": "ACH-000842",
+      "depmap_name": "SW480",
+      "has_expression": true
+    },
+    {
+      "raw": "MOLM-14",
+      "normalised": "MOLM14",
+      "n_rows": 8,
+      "depmap_id": "ACH-001574",
+      "depmap_name": "MOLM14",
+      "has_expression": true
+    },
+    {
+      "raw": "CAKI-1",
+      "normalised": "CAKI1",
+      "n_rows": 8,
+      "depmap_id": "ACH-000433",
+      "depmap_name": "CAKI1",
+      "has_expression": true
+    },
+    {
+      "raw": "HT 1080",
+      "normalised": "HT1080",
+      "n_rows": 8,
+      "depmap_id": "ACH-000054",
+      "depmap_name": "HT1080",
+      "has_expression": true
+    },
+    {
+      "raw": "HT-29",
+      "normalised": "HT29",
+      "n_rows": 8,
+      "depmap_id": "ACH-000552",
+      "depmap_name": "HT29",
+      "has_expression": true
+    },
+    {
+      "raw": "KU812",
+      "normalised": "KU812",
+      "n_rows": 7,
+      "depmap_id": "ACH-000074",
+      "depmap_name": "KU812",
+      "has_expression": true
+    },
+    {
+      "raw": "HCC-827",
+      "normalised": "HCC827",
+      "n_rows": 7,
+      "depmap_id": "ACH-000012",
+      "depmap_name": "HCC827",
+      "has_expression": true
+    },
+    {
+      "raw": "H2023",
+      "normalised": "NCIH2023",
+      "n_rows": 6,
+      "depmap_id": "ACH-000781",
+      "depmap_name": "NCIH2023",
+      "has_expression": true
+    },
+    {
+      "raw": "JURKAT E6-1",
+      "normalised": "JURKAT",
+      "n_rows": 6,
+      "depmap_id": "ACH-000995",
+      "depmap_name": "JURKAT",
+      "has_expression": true
+    },
+    {
+      "raw": "LNCAP (AR T878A)",
+      "normalised": "LNCAPCLONEFGC",
+      "n_rows": 6,
+      "depmap_id": "ACH-000977",
+      "depmap_name": "LNCAPCLONEFGC",
+      "has_expression": true
+    },
+    {
+      "raw": "PA-TU-8988T",
+      "normalised": "PATU8988T",
+      "n_rows": 6,
+      "depmap_id": "ACH-000023",
+      "depmap_name": "PATU8988T",
+      "has_expression": true
+    },
+    {
+      "raw": "BT474",
+      "normalised": "BT474",
+      "n_rows": 6,
+      "depmap_id": "ACH-000927",
+      "depmap_name": "BT474",
+      "has_expression": true
+    },
+    {
+      "raw": "MV4-11 (WDR5-HIBIT)",
+      "normalised": "MV411",
+      "n_rows": 6,
+      "depmap_id": "ACH-000045",
+      "depmap_name": "MV411",
+      "has_expression": true
+    },
+    {
+      "raw": "PA1",
+      "normalised": "PA1",
+      "n_rows": 5,
+      "depmap_id": "ACH-001374",
+      "depmap_name": "PA1",
+      "has_expression": true
+    },
+    {
+      "raw": "CAL-148",
+      "normalised": "CAL148",
+      "n_rows": 5,
+      "depmap_id": "ACH-000902",
+      "depmap_name": "CAL148",
+      "has_expression": true
+    },
+    {
+      "raw": "MV-4-11",
+      "normalised": "MV411",
+      "n_rows": 5,
+      "depmap_id": "ACH-000045",
+      "depmap_name": "MV411",
+      "has_expression": true
+    },
+    {
+      "raw": "MOLM13",
+      "normalised": "MOLM13",
+      "n_rows": 5,
+      "depmap_id": "ACH-000362",
+      "depmap_name": "MOLM13",
+      "has_expression": true
+    },
+    {
+      "raw": "EBC-1",
+      "normalised": "EBC1",
+      "n_rows": 5,
+      "depmap_id": "ACH-000563",
+      "depmap_name": "EBC1",
+      "has_expression": true
+    },
+    {
+      "raw": "MDA-MB-453",
+      "normalised": "MDAMB453",
+      "n_rows": 4,
+      "depmap_id": "ACH-000910",
+      "depmap_name": "MDAMB453",
+      "has_expression": true
+    },
+    {
+      "raw": "MHH-CALL-4",
+      "normalised": "MHHCALL4",
+      "n_rows": 4,
+      "depmap_id": "ACH-000156",
+      "depmap_name": "MHHCALL4",
+      "has_expression": true
+    },
+    {
+      "raw": "OCILY-10",
+      "normalised": "OCILY10",
+      "n_rows": 4,
+      "depmap_id": "ACH-001146",
+      "depmap_name": "OCILY10",
+      "has_expression": false
+    },
+    {
+      "raw": "T47D",
+      "normalised": "T47D",
+      "n_rows": 4,
+      "depmap_id": "ACH-000147",
+      "depmap_name": "T47D",
+      "has_expression": true
+    },
+    {
+      "raw": "HEPG2",
+      "normalised": "HEPG2",
+      "n_rows": 4,
+      "depmap_id": "ACH-000739",
+      "depmap_name": "HEPG2",
+      "has_expression": true
+    },
+    {
+      "raw": "MM.1 S",
+      "normalised": "MM1S",
+      "n_rows": 4,
+      "depmap_id": "ACH-000763",
+      "depmap_name": "MM1S",
+      "has_expression": true
+    },
+    {
+      "raw": "PC9",
+      "normalised": "PC9",
+      "n_rows": 3,
+      "depmap_id": "ACH-000779",
+      "depmap_name": "PC9",
+      "has_expression": true
+    },
+    {
+      "raw": "HUH7.5",
+      "normalised": "HUH7",
+      "n_rows": 3,
+      "depmap_id": "ACH-000480",
+      "depmap_name": "HUH7",
+      "has_expression": true
+    },
+    {
+      "raw": "KATO III",
+      "normalised": "KATOIII",
+      "n_rows": 3,
+      "depmap_id": "ACH-000793",
+      "depmap_name": "KATOIII",
+      "has_expression": true
+    },
+    {
+      "raw": "CWR22RV1",
+      "normalised": "22RV1",
+      "n_rows": 3,
+      "depmap_id": "ACH-000956",
+      "depmap_name": "22RV1",
+      "has_expression": true
+    },
+    {
+      "raw": "HL60",
+      "normalised": "HL60",
+      "n_rows": 3,
+      "depmap_id": "ACH-000002",
+      "depmap_name": "HL60",
+      "has_expression": true
+    },
+    {
+      "raw": "PC-3",
+      "normalised": "PC3",
+      "n_rows": 3,
+      "depmap_id": "ACH-000090",
+      "depmap_name": "PC3",
+      "has_expression": true
+    },
+    {
+      "raw": "NCI-H1975",
+      "normalised": "NCIH1975",
+      "n_rows": 2,
+      "depmap_id": "ACH-000587",
+      "depmap_name": "NCIH1975",
+      "has_expression": true
+    },
+    {
+      "raw": "NCI-H2030",
+      "normalised": "NCIH2030",
+      "n_rows": 2,
+      "depmap_id": "ACH-000521",
+      "depmap_name": "NCIH2030",
+      "has_expression": true
+    },
+    {
+      "raw": "CALU-1",
+      "normalised": "CALU1",
+      "n_rows": 2,
+      "depmap_id": "ACH-000511",
+      "depmap_name": "CALU1",
+      "has_expression": true
+    },
+    {
+      "raw": "EOL-1",
+      "normalised": "EOL1",
+      "n_rows": 2,
+      "depmap_id": "ACH-000198",
+      "depmap_name": "EOL1",
+      "has_expression": true
+    },
+    {
+      "raw": "RI-1",
+      "normalised": "RI1",
+      "n_rows": 2,
+      "depmap_id": "ACH-000398",
+      "depmap_name": "RI1",
+      "has_expression": true
+    },
+    {
+      "raw": "HLE",
+      "normalised": "HLE",
+      "n_rows": 2,
+      "depmap_id": "ACH-001089",
+      "depmap_name": "HLE",
+      "has_expression": false
+    },
+    {
+      "raw": "HLF",
+      "normalised": "HLF",
+      "n_rows": 2,
+      "depmap_id": "ACH-000393",
+      "depmap_name": "HLF",
+      "has_expression": true
+    },
+    {
+      "raw": "HUH-1",
+      "normalised": "HUH1",
+      "n_rows": 2,
+      "depmap_id": "ACH-000475",
+      "depmap_name": "HUH1",
+      "has_expression": true
+    },
+    {
+      "raw": "NCI-H2228",
+      "normalised": "NCIH2228",
+      "n_rows": 2,
+      "depmap_id": "ACH-000447",
+      "depmap_name": "NCIH2228",
+      "has_expression": true
+    },
+    {
+      "raw": "OVCAR-5",
+      "normalised": "OVCAR5",
+      "n_rows": 2,
+      "depmap_id": "ACH-001151",
+      "depmap_name": "OVCAR5",
+      "has_expression": true
+    },
+    {
+      "raw": "NGP",
+      "normalised": "NGP",
+      "n_rows": 2,
+      "depmap_id": "ACH-001366",
+      "depmap_name": "NGP",
+      "has_expression": true
+    },
+    {
+      "raw": "H3255",
+      "normalised": "NCIH3255",
+      "n_rows": 2,
+      "depmap_id": "ACH-000109",
+      "depmap_name": "NCIH3255",
+      "has_expression": true
+    },
+    {
+      "raw": "SU-DHL-1",
+      "normalised": "SUDHL1",
+      "n_rows": 2,
+      "depmap_id": "ACH-000664",
+      "depmap_name": "SUDHL1",
+      "has_expression": true
+    },
+    {
+      "raw": "22RV1 PROSTATE CANCER",
+      "normalised": "22RV1",
+      "n_rows": 2,
+      "depmap_id": "ACH-000956",
+      "depmap_name": "22RV1",
+      "has_expression": true
+    },
+    {
+      "raw": "KCL-22",
+      "normalised": "KCL22",
+      "n_rows": 2,
+      "depmap_id": "ACH-000983",
+      "depmap_name": "KCL22",
+      "has_expression": true
+    },
+    {
+      "raw": "HL-60",
+      "normalised": "HL60",
+      "n_rows": 2,
+      "depmap_id": "ACH-000002",
+      "depmap_name": "HL60",
+      "has_expression": true
+    },
+    {
+      "raw": "PANC1",
+      "normalised": "PANC1",
+      "n_rows": 2,
+      "depmap_id": "ACH-000164",
+      "depmap_name": "PANC1",
+      "has_expression": true
+    },
+    {
+      "raw": "NCI-H23",
+      "normalised": "NCIH23",
+      "n_rows": 1,
+      "depmap_id": "ACH-000900",
+      "depmap_name": "NCIH23",
+      "has_expression": true
+    },
+    {
+      "raw": "CHL-1",
+      "normalised": "CHL1",
+      "n_rows": 1,
+      "depmap_id": "ACH-001024",
+      "depmap_name": "CHL1",
+      "has_expression": false
+    },
+    {
+      "raw": "MDA-MB-468",
+      "normalised": "MDAMB468",
+      "n_rows": 1,
+      "depmap_id": "ACH-000849",
+      "depmap_name": "MDAMB468",
+      "has_expression": true
+    },
+    {
+      "raw": "H1666",
+      "normalised": "NCIH1666",
+      "n_rows": 1,
+      "depmap_id": "ACH-000448",
+      "depmap_name": "NCIH1666",
+      "has_expression": true
+    },
+    {
+      "raw": "RS4; 11",
+      "normalised": "RS411",
+      "n_rows": 1,
+      "depmap_id": "ACH-000874",
+      "depmap_name": "RS411",
+      "has_expression": true
+    },
+    {
+      "raw": "HS578T",
+      "normalised": "HS578T",
+      "n_rows": 1,
+      "depmap_id": "ACH-000148",
+      "depmap_name": "HS578T",
+      "has_expression": true
+    },
+    {
+      "raw": "KARPAS 299",
+      "normalised": "KARPAS299",
+      "n_rows": 1,
+      "depmap_id": "ACH-000053",
+      "depmap_name": "KARPAS299",
+      "has_expression": true
+    },
+    {
+      "raw": "KARPAS299",
+      "normalised": "KARPAS299",
+      "n_rows": 1,
+      "depmap_id": "ACH-000053",
+      "depmap_name": "KARPAS299",
+      "has_expression": true
+    },
+    {
+      "raw": "CCLP1",
+      "normalised": "CCLP1",
+      "n_rows": 1,
+      "depmap_id": "ACH-001959",
+      "depmap_name": "CCLP1",
+      "has_expression": true
+    },
+    {
+      "raw": "WILD-TYPE (WT) MM.1S",
+      "normalised": "MM1S",
+      "n_rows": 1,
+      "depmap_id": "ACH-000763",
+      "depmap_name": "MM1S",
+      "has_expression": true
+    },
+    {
+      "raw": "MKN-45",
+      "normalised": "MKN45",
+      "n_rows": 1,
+      "depmap_id": "ACH-000356",
+      "depmap_name": "MKN45",
+      "has_expression": true
+    },
+    {
+      "raw": "MDA-PCA-2B",
+      "normalised": "MDAPCA2B",
+      "n_rows": 1,
+      "depmap_id": "ACH-000952",
+      "depmap_name": "MDAPCA2B",
+      "has_expression": true
+    },
+    {
+      "raw": "SK-LU-1",
+      "normalised": "SKLU1",
+      "n_rows": 1,
+      "depmap_id": "ACH-000309",
+      "depmap_name": "SKLU1",
+      "has_expression": false
+    },
+    {
+      "raw": "KASUMI-1",
+      "normalised": "KASUMI1",
+      "n_rows": 1,
+      "depmap_id": "ACH-000263",
+      "depmap_name": "KASUMI1",
+      "has_expression": true
+    },
+    {
+      "raw": "OCI-AML2",
+      "normalised": "OCIAML2",
+      "n_rows": 1,
+      "depmap_id": "ACH-000113",
+      "depmap_name": "OCIAML2",
+      "has_expression": true
+    },
+    {
+      "raw": "PFEIFFER",
+      "normalised": "PFEIFFER",
+      "n_rows": 1,
+      "depmap_id": "ACH-000140",
+      "depmap_name": "PFEIFFER",
+      "has_expression": true
+    },
+    {
+      "raw": "Z138",
+      "normalised": "Z138",
+      "n_rows": 1,
+      "depmap_id": "ACH-002500",
+      "depmap_name": "Z138",
+      "has_expression": true
+    },
+    {
+      "raw": "MIA PACA-2",
+      "normalised": "MIAPACA2",
+      "n_rows": 1,
+      "depmap_id": "ACH-000601",
+      "depmap_name": "MIAPACA2",
+      "has_expression": true
+    },
+    {
+      "raw": "OVCAR8",
+      "normalised": "OVCAR8",
+      "n_rows": 1,
+      "depmap_id": "ACH-000696",
+      "depmap_name": "OVCAR8",
+      "has_expression": true
+    },
+    {
+      "raw": "MV4; 11",
+      "normalised": "MV411",
+      "n_rows": 1,
+      "depmap_id": "ACH-000045",
+      "depmap_name": "MV411",
+      "has_expression": true
+    },
+    {
+      "raw": "SUM149",
+      "normalised": "SUM149PT",
+      "n_rows": 1,
+      "depmap_id": "ACH-001390",
+      "depmap_name": "SUM149PT",
+      "has_expression": true
+    },
+    {
+      "raw": "DOHH2",
+      "normalised": "DOHH2",
+      "n_rows": 1,
+      "depmap_id": "ACH-000056",
+      "depmap_name": "DOHH2",
+      "has_expression": true
+    },
+    {
+      "raw": "HCC1937",
+      "normalised": "HCC1937",
+      "n_rows": 1,
+      "depmap_id": "ACH-000223",
+      "depmap_name": "HCC1937",
+      "has_expression": true
+    },
+    {
+      "raw": "MDA-MB-436",
+      "normalised": "MDAMB436",
+      "n_rows": 1,
+      "depmap_id": "ACH-000573",
+      "depmap_name": "MDAMB436",
+      "has_expression": true
+    },
+    {
+      "raw": "KYSE-270",
+      "normalised": "KYSE270",
+      "n_rows": 1,
+      "depmap_id": "ACH-000873",
+      "depmap_name": "KYSE270",
+      "has_expression": true
+    },
+    {
+      "raw": "T-CELL LEUKEMIA JURKAT",
+      "normalised": "JURKAT",
+      "n_rows": 1,
+      "depmap_id": "ACH-000995",
+      "depmap_name": "JURKAT",
+      "has_expression": true
+    },
+    {
+      "raw": "HT-1080 FIBROSARCOMA",
+      "normalised": "HT1080",
+      "n_rows": 1,
+      "depmap_id": "ACH-000054",
+      "depmap_name": "HT1080",
+      "has_expression": true
+    },
+    {
+      "raw": "CAL33",
+      "normalised": "CAL33",
+      "n_rows": 1,
+      "depmap_id": "ACH-000518",
+      "depmap_name": "CAL33",
+      "has_expression": true
+    }
+  ]
+}

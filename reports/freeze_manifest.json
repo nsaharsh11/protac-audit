@@ -1,0 +1,67 @@
+{
+  "kind": "freeze_holdout",
+  "seed": 20261220,
+  "config": {
+    "data": "data/dataset.csv",
+    "frac": 0.15,
+    "seed": 20261220,
+    "ids": "data/holdout_ids.json",
+    "rows_out": "data/holdout_rows.csv",
+    "dev_out": "data/development.csv",
+    "verify": false,
+    "unlock": false
+  },
+  "git": {
+    "commit": "9a7b19193153daceb365ecc92e2d1a60b25b745c",
+    "branch": "main",
+    "dirty": true,
+    "dirty_files": [
+      "ata/development.csv",
+      "data/holdout_ids.json",
+      "src/baselines/headtohead.py",
+      "src/baselines/se3_protacs.py",
+      "src/splits_identity.py",
+      "data/curated_extended.csv",
+      "data/dataset.csv",
+      "data/external_holdout.csv",
+      "data/external_holdout_imported_labels.csv",
+      "reports/CORPUS_REPORT.md",
+      "reports/LABEL_SENSITIVITY.md",
+      "reports/corpus_report.json",
+      "reports/cross_source_disagreements.csv",
+      "reports/dataset_manifest.json",
+      "reports/dataset_report.json",
+      "reports/label_rule_disagreements.csv",
+      "reports/label_sensitivity.json",
+      "src/baselines/render_headtohead.py",
+      "src/build_dataset.py",
+      "src/corpus.py",
+      "src/label_sensitivity.py"
+    ]
+  },
+  "libraries": {
+    "python": "3.12.3",
+    "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "sklearn": "1.10.0",
+    "rdkit": "2026.09.3",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.4.1",
+    "scipy": "1.18.1"
+  },
+  "inputs": {
+    "data/dataset.csv": "0408497145136e4d794ccf5c255d632d438e9a339bebc68979f7db43f7f345fb"
+  },
+  "inputs_digest": "deb4d71bccd77f4fa4c5542e2a24bcfd393d92bb2316b38437cc0c28423f160f",
+  "outputs": {
+    "data/holdout_ids.json": "87798c756a8e5d2734918c607e1f22ca40d58d83ffea1e4820dafe57679307f2",
+    "data/development.csv": "95a558d3c011f15d4393001cf4ff7e03d13b1db42f28a7f989999583250d606e"
+  },
+  "metrics": {},
+  "notes": [
+    "holdout grouped by publication; scored exactly once via --unlock"
+  ],
+  "started_at": 1797740877.5437186,
+  "duration_sec": 3.79
+}

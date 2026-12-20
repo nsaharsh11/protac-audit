@@ -1,0 +1,993 @@
+{
+  "n_folds_scored": 40,
+  "n_folds_affected": 25,
+  "n_folds_unaffected": 15,
+  "skipped": [
+    {
+      "fold": "loto_P30530",
+      "reason": "A: too few exact rows (same as benchmark)"
+    }
+  ],
+  "n_C_seeds": 5,
+  "n_removed_affected": {
+    "n": 25,
+    "mean": 20.16,
+    "sd": 19.890701345100933
+  },
+  "n_removed_total": 504,
+  "models": {
+    "aft_censored": {
+      "spearman": {
+        "all_folds": {
+          "A": {
+            "n": 40,
+            "mean": 0.37369438502425123,
+            "sd": 0.4371400476392985
+          },
+          "B": {
+            "n": 40,
+            "mean": 0.18592786920534682,
+            "sd": 0.3748028290541089
+          },
+          "C": {
+            "n": 40,
+            "mean": 0.37316592388758707,
+            "sd": 0.4240102849762529
+          },
+          "C_seed_to_seed_sd_mean": 0.029654890864696425,
+          "B_minus_C": {
+            "paired_bootstrap": {
+              "n_folds": 40,
+              "mean_difference": -0.18723805468224025,
+              "ci95": [
+                -0.2993584296424752,
+                -0.07205518898988224
+              ],
+              "p_value": 0.0026,
+              "n_boot": 10000,
+              "folds_favouring_a": 3,
+              "folds_favouring_b": 22
+            },
+            "nadeau_bengio": {
+              "n_folds": 40,
+              "mean_difference": -0.18723805468224025,
+              "t": -2.385418244193951,
+              "p_value": 0.022014399876546346,
+              "p_value_uncorrected": 0.0027420996454986636,
+              "variance_inflation": 1.7978945249018456,
+              "ci95": [
+                -0.3460046416373457,
+                -0.028471467727134797
+              ],
+              "n_train": 1738.325,
+              "n_test": 34.675
+            },
+            "verdict": "significant under both tests",
+            "definition": "B - C (positive = B better)"
+          },
+          "A_minus_B": {
+            "paired_bootstrap": {
+              "n_folds": 40,
+              "mean_difference": 0.1877665158189043,
+              "ci95": [
+                0.07087686353248238,
+                0.3007112406198873
+              ],
+              "p_value": 0.003,
+              "n_boot": 10000,
+              "folds_favouring_a": 23,
+              "folds_favouring_b": 2
+            },
+            "nadeau_bengio": {
+              "n_folds": 40,
+              "mean_difference": 0.1877665158189043,
+              "t": 2.3761457827130723,
+              "p_value": 0.022501586742284505,
+              "p_value_uncorrected": 0.002837025696543731,
+              "variance_inflation": 1.7978945249018456,
+              "ci95": [
+                0.027930520318581953,
+                0.34760251131922665
+              ],
+              "n_train": 1738.325,
+              "n_test": 34.675
+            },
+            "verdict": "significant under both tests",
+            "definition": "A - B (positive = A better)"
+          },
+          "A_minus_C": {
+            "paired_bootstrap": {
+              "n_folds": 40,
+              "mean_difference": 0.0005284611366640768,
+              "ci95": [
+                -0.024547637167164852,
+                0.019398906209593003
+              ],
+              "p_value": 0.8846,
+              "n_boot": 10000,
+              "folds_favouring_a": 15,
+              "folds_favouring_b": 10
+            },
+            "nadeau_bengio": {
+              "n_folds": 40,
+              "mean_difference": 0.0005284611366640768,
+              "t": 0.03442945612382914,
+              "p_value": 0.972710310376314,
+              "p_value_uncorrected": 0.9634143729224526,
+              "variance_inflation": 1.797894524901845,
+              "ci95": [
+                -0.030518022399941166,
+                0.03157494467326932
+              ],
+              "n_train": 1738.325,
+              "n_test": 34.675
+            },
+            "verdict": "not significant under either test",
+            "definition": "A - C (positive = A better)"
+          },
+          "folds_B_lt_C": 22,
+          "folds_B_gt_C": 3
+        },
+        "affected_folds_only": {
+          "A": {
+            "n": 25,
+            "mean": 0.4872076122771331,
+            "sd": 0.4564987817640224
+          },
+          "B": {
+            "n": 25,
+            "mean": 0.1867811869668862,
+            "sd": 0.4024093816548004
+          },
+          "C": {
+            "n": 25,
+            "mean": 0.4863620744584706,
+            "sd": 0.4361392318770565
+          },
+          "C_seed_to_seed_sd_mean": 0.04744782538351429,
+          "B_minus_C": {
+            "paired_bootstrap": {
+              "n_folds": 25,
+              "mean_difference": -0.29958088749158435,
+              "ci95": [
+                -0.4571603248915439,
+                -0.12309964717671464
+              ],
+              "p_value": 0.0014,
+              "n_boot": 10000,
+              "folds_favouring_a": 3,
+              "folds_favouring_b": 22
+            },
+            "nadeau_bengio": {
+              "n_folds": 25,
+              "mean_difference": -0.29958088749158435,
+              "t": -2.8303368740625205,
+              "p_value": 0.009252417069761824,
+              "p_value_uncorrected": 0.0020461292191119263,
+              "variance_inflation": 1.492304860935379,
+              "ci95": [
+                -0.5180370608366481,
+                -0.08112471414652056
+              ],
+              "n_train": 1738.76,
+              "n_test": 34.24
+            },
+            "verdict": "significant under both tests",
+            "definition": "B - C (positive = B better)"
+          },
+          "A_minus_B": {
+            "paired_bootstrap": {
+              "n_folds": 25,
+              "mean_difference": 0.3004264253102469,
+              "ci95": [
+                0.12283148741360726,
+                0.4602169619747778
+              ],
+              "p_value": 0.0014,
+              "n_boot": 10000,
+              "folds_favouring_a": 23,
+              "folds_favouring_b": 2
+            },
+            "nadeau_bengio": {
+              "n_folds": 25,
+              "mean_difference": 0.3004264253102469,
+              "t": 2.8172940849913437,
+              "p_value": 0.009537841639675986,
+              "p_value_uncorrected": 0.002128121237972746,
+              "variance_inflation": 1.492304860935379,
+              "ci95": [
+                0.08033947365827804,
+                0.5205133769622157
+              ],
+              "n_train": 1738.76,
+              "n_test": 34.24
+            },
+            "verdict": "significant under both tests",
+            "definition": "A - B (positive = A better)"
+          },
+          "A_minus_C": {
+            "paired_bootstrap": {
+              "n_folds": 25,
+              "mean_difference": 0.0008455378186625251,
+              "ci95": [
+                -0.03921992602586912,
+                0.03072172692906197
+              ],
+              "p_value": 0.8862,
+              "n_boot": 10000,
+              "folds_favouring_a": 15,
+              "folds_favouring_b": 10
+            },
+            "nadeau_bengio": {
+              "n_folds": 25,
+              "mean_difference": 0.0008455378186625251,
+              "t": 0.03749936546109194,
+              "p_value": 0.9703970240216394,
+              "p_value_uncorrected": 0.9638413699617828,
+              "variance_inflation": 1.4923048609353797,
+              "ci95": [
+                -0.04569136397372496,
+                0.047382439611050015
+              ],
+              "n_train": 1738.76,
+              "n_test": 34.24
+            },
+            "verdict": "not significant under either test",
+            "definition": "A - C (positive = A better)"
+          },
+          "folds_B_lt_C": 22,
+          "folds_B_gt_C": 3
+        }
+      },
+      "c_index": {
+        "all_folds": {
+          "A": {
+            "n": 40,
+            "mean": 0.6474731904677605,
+            "sd": 0.18483160899595058
+          },
+          "B": {
+            "n": 40,
+            "mean": 0.5649700368172003,
+            "sd": 0.1534199205594041
+          },
+          "C": {
+            "n": 40,
+            "mean": 0.6479368525052813,
+            "sd": 0.18273836231344334
+          },
+          "C_seed_to_seed_sd_mean": 0.013584696257110226,
+          "B_minus_C": {
+            "paired_bootstrap": {
+              "n_folds": 40,
+              "mean_difference": -0.08296681568808104,
+              "ci95": [
+                -0.12926158950616398,
+                -0.038336688827168376
+              ],
+              "p_value": 0.0006,
+              "n_boot": 10000,
+              "folds_favouring_a": 4,
+              "folds_favouring_b": 21
+            },
+            "nadeau_bengio": {
+              "n_folds": 40,
+              "mean_difference": -0.08296681568808104,
+              "t": -2.6485317866673097,
+              "p_value": 0.011609406715769007,
+              "p_value_uncorrected": 0.0010197348407932638,
+              "variance_inflation": 1.7978945249018456,
+              "ci95": [
+                -0.146328798202858,
+                -0.019604833173304095
+              ],
+              "n_train": 1738.325,
+              "n_test": 34.675
+            },
+            "verdict": "significant under both tests",
+            "definition": "B - C (positive = B better)"
+          },
+          "A_minus_B": {
+            "paired_bootstrap": {
+              "n_folds": 40,
+              "mean_difference": 0.08250315365056024,
+              "ci95": [
+                0.03859941317960441,
+                0.12871200633676513
+              ],
+              "p_value": 0.0004,
+              "n_boot": 10000,
+              "folds_favouring_a": 21,
+              "folds_favouring_b": 4
+            },
+            "nadeau_bengio": {
+              "n_folds": 40,
+              "mean_difference": 0.08250315365056024,
+              "t": 2.6363454814012552,
+              "p_value": 0.011967903293505028,
+              "p_value_uncorrected": 0.0010685471540078095,
+              "variance_inflation": 1.797894524901845,
+              "ci95": [
+                0.01920402197731394,
+                0.14580228532380654
+              ],
+              "n_train": 1738.325,
+              "n_test": 34.675
+            },
+            "verdict": "significant under both tests",
+            "definition": "A - B (positive = A better)"
+          },
+          "A_minus_C": {
+            "paired_bootstrap": {
+              "n_folds": 40,
+              "mean_difference": -0.0004636620375208095,
+              "ci95": [
+                -0.010287168074428208,
+                0.007543005431135344
+              ],
+              "p_value": 0.9614,
+              "n_boot": 10000,
+              "folds_favouring_a": 17,
+              "folds_favouring_b": 8
+            },
+            "nadeau_bengio": {
+              "n_folds": 40,
+              "mean_difference": -0.0004636620375208095,
+              "t": -0.07502337904659928,
+              "p_value": 0.940579626712658,
+              "p_value_uncorrected": 0.920386910320289,
+              "variance_inflation": 1.7978945249018456,
+              "ci95": [
+                -0.012964365220678708,
+                0.01203704114563709
+              ],
+              "n_train": 1738.325,
+              "n_test": 34.675
+            },
+            "verdict": "not significant under either test",
+            "definition": "A - C (positive = A better)"
+          },
+          "folds_B_lt_C": 21,
+          "folds_B_gt_C": 4
+        },
+        "affected_folds_only": {
+          "A": {
+            "n": 25,
+            "mean": 0.6998644649694985,
+            "sd": 0.1847152360926225
+          },
+          "B": {
+            "n": 25,
+            "mean": 0.567859419128602,
+            "sd": 0.15638219326232816
+          },
+          "C": {
+            "n": 25,
+            "mean": 0.7006063242295317,
+            "sd": 0.18107521056979106
+          },
+          "C_seed_to_seed_sd_mean": 0.021735514011376366,
+          "B_minus_C": {
+            "paired_bootstrap": {
+              "n_folds": 25,
+              "mean_difference": -0.13274690510092968,
+              "ci95": [
+                -0.1952210636385107,
+                -0.06606020073198342
+              ],
+              "p_value": 0.0002,
+              "n_boot": 10000,
+              "folds_favouring_a": 4,
+              "folds_favouring_b": 21
+            },
+            "nadeau_bengio": {
+              "n_folds": 25,
+              "mean_difference": -0.13274690510092968,
+              "t": -3.2131534531017696,
+              "p_value": 0.0037202476812960208,
+              "p_value_uncorrected": 0.0006364255321544594,
+              "variance_inflation": 1.492304860935379,
+              "ci95": [
+                -0.21801396454806,
+                -0.04747984565379937
+              ],
+              "n_train": 1738.76,
+              "n_test": 34.24
+            },
+            "verdict": "significant under both tests",
+            "definition": "B - C (positive = B better)"
+          },
+          "A_minus_B": {
+            "paired_bootstrap": {
+              "n_folds": 25,
+              "mean_difference": 0.13200504584089637,
+              "ci95": [
+                0.06544897210449799,
+                0.19497820329905252
+              ],
+              "p_value": 0.0002,
+              "n_boot": 10000,
+              "folds_favouring_a": 21,
+              "folds_favouring_b": 4
+            },
+            "nadeau_bengio": {
+              "n_folds": 25,
+              "mean_difference": 0.13200504584089637,
+              "t": 3.194840521645665,
+              "p_value": 0.0038889490117574553,
+              "p_value_uncorrected": 0.0006733414306862117,
+              "variance_inflation": 1.492304860935379,
+              "ci95": [
+                0.04672848120713781,
+                0.21728161047465494
+              ],
+              "n_train": 1738.76,
+              "n_test": 34.24
+            },
+            "verdict": "significant under both tests",
+            "definition": "A - B (positive = A better)"
+          },
+          "A_minus_C": {
+            "paired_bootstrap": {
+              "n_folds": 25,
+              "mean_difference": -0.0007418592600332951,
+              "ci95": [
+                -0.016506248919374713,
+                0.011758831479793145
+              ],
+              "p_value": 0.971,
+              "n_boot": 10000,
+              "folds_favouring_a": 17,
+              "folds_favouring_b": 8
+            },
+            "nadeau_bengio": {
+              "n_folds": 25,
+              "mean_difference": -0.0007418592600332951,
+              "t": -0.08171787536762078,
+              "p_value": 0.9355487547010959,
+              "p_value_uncorrected": 0.9213112667239561,
+              "variance_inflation": 1.4923048609353797,
+              "ci95": [
+                -0.019478546341349993,
+                0.017994827821283404
+              ],
+              "n_train": 1738.76,
+              "n_test": 34.24
+            },
+            "verdict": "not significant under either test",
+            "definition": "A - C (positive = A better)"
+          },
+          "folds_B_lt_C": 21,
+          "folds_B_gt_C": 4
+        }
+      },
+      "spearman_B_minus_each_C_seed_mean_over_affected": [
+        -0.2895220825524502,
+        -0.3146608289201032,
+        -0.3015632309245373,
+        -0.3007655923558402,
+        -0.291392702704991
+      ],
+      "pooled_centred_spearman_affected_folds_by_row_type": {
+        "A": {
+          "identical_compound_rows": {
+            "n_rows": 339,
+            "within_fold_centred_spearman": 0.829028766216434
+          },
+          "other_rows": {
+            "n_rows": 428,
+            "within_fold_centred_spearman": 0.24456222527076546
+          }
+        },
+        "B": {
+          "identical_compound_rows": {
+            "n_rows": 339,
+            "within_fold_centred_spearman": 0.3364811413540915
+          },
+          "other_rows": {
+            "n_rows": 428,
+            "within_fold_centred_spearman": 0.13284165161511455
+          }
+        },
+        "C": {
+          "identical_compound_rows": {
+            "n_rows": 339,
+            "within_fold_centred_spearman": 0.8266983711479964
+          },
+          "other_rows": {
+            "n_rows": 428,
+            "within_fold_centred_spearman": 0.24302483231391753
+          }
+        }
+      }
+    },
+    "point_lgbm": {
+      "spearman": {
+        "all_folds": {
+          "A": {
+            "n": 40,
+            "mean": 0.3448537876986693,
+            "sd": 0.4476886325632308
+          },
+          "B": {
+            "n": 40,
+            "mean": 0.18437207004973968,
+            "sd": 0.366738505837506
+          },
+          "C": {
+            "n": 40,
+            "mean": 0.3419130176246953,
+            "sd": 0.43871172692283045
+          },
+          "C_seed_to_seed_sd_mean": 0.033774085903448825,
+          "B_minus_C": {
+            "paired_bootstrap": {
+              "n_folds": 40,
+              "mean_difference": -0.15754094757495557,
+              "ci95": [
+                -0.26699601666548056,
+                -0.048589077775366786
+              ],
+              "p_value": 0.0046,
+              "n_boot": 10000,
+              "folds_favouring_a": 5,
+              "folds_favouring_b": 20
+            },
+            "nadeau_bengio": {
+              "n_folds": 40,
+              "mean_difference": -0.15754094757495557,
+              "t": -2.092238776975128,
+              "p_value": 0.042975031972035935,
+              "p_value_uncorrected": 0.007798800092149635,
+              "variance_inflation": 1.797894524901845,
+              "ci95": [
+                -0.30984509550521744,
+                -0.005236799644693729
+              ],
+              "n_train": 1738.325,
+              "n_test": 34.675
+            },
+            "verdict": "significant under both tests",
+            "definition": "B - C (positive = B better)"
+          },
+          "A_minus_B": {
+            "paired_bootstrap": {
+              "n_folds": 40,
+              "mean_difference": 0.16048171764892966,
+              "ci95": [
+                0.04936429582201446,
+                0.2715715852023127
+              ],
+              "p_value": 0.0046,
+              "n_boot": 10000,
+              "folds_favouring_a": 19,
+              "folds_favouring_b": 5
+            },
+            "nadeau_bengio": {
+              "n_folds": 40,
+              "mean_difference": 0.16048171764892966,
+              "t": 2.0793488613258906,
+              "p_value": 0.04420762060689148,
+              "p_value_uncorrected": 0.008152916106187959,
+              "variance_inflation": 1.797894524901845,
+              "ci95": [
+                0.00437279376522412,
+                0.31659064153263516
+              ],
+              "n_train": 1738.325,
+              "n_test": 34.675
+            },
+            "verdict": "significant under both tests",
+            "definition": "A - B (positive = A better)"
+          },
+          "A_minus_C": {
+            "paired_bootstrap": {
+              "n_folds": 40,
+              "mean_difference": 0.002940770073974075,
+              "ci95": [
+                -0.018707288106421888,
+                0.021653076013444416
+              ],
+              "p_value": 0.739,
+              "n_boot": 10000,
+              "folds_favouring_a": 17,
+              "folds_favouring_b": 7
+            },
+            "nadeau_bengio": {
+              "n_folds": 40,
+              "mean_difference": 0.002940770073974075,
+              "t": 0.2128905009636288,
+              "p_value": 0.8325212826478602,
+              "p_value_uncorrected": 0.7768058243008649,
+              "variance_inflation": 1.7978945249018456,
+              "ci95": [
+                -0.02499973877737869,
+                0.03088127892532684
+              ],
+              "n_train": 1738.325,
+              "n_test": 34.675
+            },
+            "verdict": "not significant under either test",
+            "definition": "A - C (positive = A better)"
+          },
+          "folds_B_lt_C": 20,
+          "folds_B_gt_C": 5
+        },
+        "affected_folds_only": {
+          "A": {
+            "n": 25,
+            "mean": 0.4425249757337144,
+            "sd": 0.4835112208481834
+          },
+          "B": {
+            "n": 25,
+            "mean": 0.185754227495427,
+            "sd": 0.39133602541471624
+          },
+          "C": {
+            "n": 25,
+            "mean": 0.43781974361535597,
+            "sd": 0.47095810937413246
+          },
+          "C_seed_to_seed_sd_mean": 0.05403853744551813,
+          "B_minus_C": {
+            "paired_bootstrap": {
+              "n_folds": 25,
+              "mean_difference": -0.25206551611992883,
+              "ci95": [
+                -0.4074544437278666,
+                -0.08293626881969521
+              ],
+              "p_value": 0.0046,
+              "n_boot": 10000,
+              "folds_favouring_a": 5,
+              "folds_favouring_b": 20
+            },
+            "nadeau_bengio": {
+              "n_folds": 25,
+              "mean_difference": -0.25206551611992883,
+              "t": -2.430654741681032,
+              "p_value": 0.022914899199467344,
+              "p_value_uncorrected": 0.006674755155882447,
+              "variance_inflation": 1.4923048609353797,
+              "ci95": [
+                -0.46609741758041856,
+                -0.03803361465943908
+              ],
+              "n_train": 1738.76,
+              "n_test": 34.24
+            },
+            "verdict": "significant under both tests",
+            "definition": "B - C (positive = B better)"
+          },
+          "A_minus_B": {
+            "paired_bootstrap": {
+              "n_folds": 25,
+              "mean_difference": 0.2567707482382874,
+              "ci95": [
+                0.08331819485585722,
+                0.41587500481645406
+              ],
+              "p_value": 0.0052,
+              "n_boot": 10000,
+              "folds_favouring_a": 19,
+              "folds_favouring_b": 5
+            },
+            "nadeau_bengio": {
+              "n_folds": 25,
+              "mean_difference": 0.2567707482382874,
+              "t": 2.413638581780879,
+              "p_value": 0.02378803291301563,
+              "p_value_uncorrected": 0.007011195270387893,
+              "variance_inflation": 1.492304860935379,
+              "ci95": [
+                0.037206484575359244,
+                0.4763350119012155
+              ],
+              "n_train": 1738.76,
+              "n_test": 34.24
+            },
+            "verdict": "significant under both tests",
+            "definition": "A - B (positive = A better)"
+          },
+          "A_minus_C": {
+            "paired_bootstrap": {
+              "n_folds": 25,
+              "mean_difference": 0.004705232118358521,
+              "ci95": [
+                -0.029470936943659525,
+                0.03432777598056271
+              ],
+              "p_value": 0.7382,
+              "n_boot": 10000,
+              "folds_favouring_a": 17,
+              "folds_favouring_b": 7
+            },
+            "nadeau_bengio": {
+              "n_folds": 25,
+              "mean_difference": 0.004705232118358521,
+              "t": 0.2320145975548879,
+              "p_value": 0.8184936304161227,
+              "p_value_uncorrected": 0.7792786547092748,
+              "variance_inflation": 1.492304860935379,
+              "ci95": [
+                -0.0371504179293018,
+                0.04656088216601884
+              ],
+              "n_train": 1738.76,
+              "n_test": 34.24
+            },
+            "verdict": "not significant under either test",
+            "definition": "A - C (positive = A better)"
+          },
+          "folds_B_lt_C": 20,
+          "folds_B_gt_C": 5
+        }
+      },
+      "c_index": {
+        "all_folds": {
+          "A": {
+            "n": 40,
+            "mean": 0.6331292840550873,
+            "sd": 0.19452726973900253
+          },
+          "B": {
+            "n": 40,
+            "mean": 0.5594930530350825,
+            "sd": 0.1550879848131817
+          },
+          "C": {
+            "n": 40,
+            "mean": 0.6291534198544504,
+            "sd": 0.19324407786780096
+          },
+          "C_seed_to_seed_sd_mean": 0.012437645774865766,
+          "B_minus_C": {
+            "paired_bootstrap": {
+              "n_folds": 40,
+              "mean_difference": -0.06966036681936799,
+              "ci95": [
+                -0.11306801956132634,
+                -0.027942025367804026
+              ],
+              "p_value": 0.0006,
+              "n_boot": 10000,
+              "folds_favouring_a": 6,
+              "folds_favouring_b": 19
+            },
+            "nadeau_bengio": {
+              "n_folds": 40,
+              "mean_difference": -0.06966036681936799,
+              "t": -2.359507507493967,
+              "p_value": 0.02340024189663243,
+              "p_value_uncorrected": 0.003015218252240466,
+              "variance_inflation": 1.797894524901845,
+              "ci95": [
+                -0.12937680807011742,
+                -0.009943925568618568
+              ],
+              "n_train": 1738.325,
+              "n_test": 34.675
+            },
+            "verdict": "significant under both tests",
+            "definition": "B - C (positive = B better)"
+          },
+          "A_minus_B": {
+            "paired_bootstrap": {
+              "n_folds": 40,
+              "mean_difference": 0.07363623102000479,
+              "ci95": [
+                0.030619363851549182,
+                0.11770484489358024
+              ],
+              "p_value": 0.0006,
+              "n_boot": 10000,
+              "folds_favouring_a": 19,
+              "folds_favouring_b": 5
+            },
+            "nadeau_bengio": {
+              "n_folds": 40,
+              "mean_difference": 0.07363623102000479,
+              "t": 2.4146665799824807,
+              "p_value": 0.020539476023220204,
+              "p_value_uncorrected": 0.0024620294125433408,
+              "variance_inflation": 1.797894524901845,
+              "ci95": [
+                0.011953455805973547,
+                0.13531900623403603
+              ],
+              "n_train": 1738.325,
+              "n_test": 34.675
+            },
+            "verdict": "significant under both tests",
+            "definition": "A - B (positive = A better)"
+          },
+          "A_minus_C": {
+            "paired_bootstrap": {
+              "n_folds": 40,
+              "mean_difference": 0.003975864200636785,
+              "ci95": [
+                -0.00541035754840252,
+                0.013278817657231793
+              ],
+              "p_value": 0.4,
+              "n_boot": 10000,
+              "folds_favouring_a": 17,
+              "folds_favouring_b": 7
+            },
+            "nadeau_bengio": {
+              "n_folds": 40,
+              "mean_difference": 0.003975864200636785,
+              "t": 0.6256100732076507,
+              "p_value": 0.5352148480441804,
+              "p_value_uncorrected": 0.4066642339046928,
+              "variance_inflation": 1.7978945249018456,
+              "ci95": [
+                -0.008878699308378167,
+                0.016830427709651735
+              ],
+              "n_train": 1738.325,
+              "n_test": 34.675
+            },
+            "verdict": "not significant under either test",
+            "definition": "A - C (positive = A better)"
+          },
+          "folds_B_lt_C": 19,
+          "folds_B_gt_C": 6
+        },
+        "affected_folds_only": {
+          "A": {
+            "n": 25,
+            "mean": 0.6793830240944192,
+            "sd": 0.19760392183837178
+          },
+          "B": {
+            "n": 25,
+            "mean": 0.5615650544624115,
+            "sd": 0.1502389772477264
+          },
+          "C": {
+            "n": 25,
+            "mean": 0.6730216413734003,
+            "sd": 0.19706831819231432
+          },
+          "C_seed_to_seed_sd_mean": 0.019900233239785226,
+          "B_minus_C": {
+            "paired_bootstrap": {
+              "n_folds": 25,
+              "mean_difference": -0.11145658691098877,
+              "ci95": [
+                -0.17234552118671545,
+                -0.04706608386560699
+              ],
+              "p_value": 0.0004,
+              "n_boot": 10000,
+              "folds_favouring_a": 6,
+              "folds_favouring_b": 19
+            },
+            "nadeau_bengio": {
+              "n_folds": 25,
+              "mean_difference": -0.11145658691098877,
+              "t": -2.793961057887768,
+              "p_value": 0.010069378925169844,
+              "p_value_uncorrected": 0.0022828540044549216,
+              "variance_inflation": 1.492304860935379,
+              "ci95": [
+                -0.1937895488397656,
+                -0.029123624982211938
+              ],
+              "n_train": 1738.76,
+              "n_test": 34.24
+            },
+            "verdict": "significant under both tests",
+            "definition": "B - C (positive = B better)"
+          },
+          "A_minus_B": {
+            "paired_bootstrap": {
+              "n_folds": 25,
+              "mean_difference": 0.11781796963200765,
+              "ci95": [
+                0.051533235418831945,
+                0.17992575784803175
+              ],
+              "p_value": 0.0,
+              "n_boot": 10000,
+              "folds_favouring_a": 19,
+              "folds_favouring_b": 5
+            },
+            "nadeau_bengio": {
+              "n_folds": 25,
+              "mean_difference": 0.11781796963200765,
+              "t": 2.87166540106632,
+              "p_value": 0.00840055959971928,
+              "p_value_uncorrected": 0.0018061464560764147,
+              "variance_inflation": 1.492304860935379,
+              "ci95": [
+                0.03314085579864044,
+                0.20249508346537487
+              ],
+              "n_train": 1738.76,
+              "n_test": 34.24
+            },
+            "verdict": "significant under both tests",
+            "definition": "A - B (positive = A better)"
+          },
+          "A_minus_C": {
+            "paired_bootstrap": {
+              "n_folds": 25,
+              "mean_difference": 0.006361382721018855,
+              "ci95": [
+                -0.00886107600088216,
+                0.020613722149305687
+              ],
+              "p_value": 0.4016,
+              "n_boot": 10000,
+              "folds_favouring_a": 17,
+              "folds_favouring_b": 7
+            },
+            "nadeau_bengio": {
+              "n_folds": 25,
+              "mean_difference": 0.006361382721018855,
+              "t": 0.685100004310138,
+              "p_value": 0.499844794352309,
+              "p_value_uncorrected": 0.410895279530742,
+              "variance_inflation": 1.492304860935379,
+              "ci95": [
+                -0.01280260584309843,
+                0.02552537128513614
+              ],
+              "n_train": 1738.76,
+              "n_test": 34.24
+            },
+            "verdict": "not significant under either test",
+            "definition": "A - C (positive = A better)"
+          },
+          "folds_B_lt_C": 19,
+          "folds_B_gt_C": 6
+        }
+      },
+      "spearman_B_minus_each_C_seed_mean_over_affected": [
+        -0.25854470815531305,
+        -0.25596862160452816,
+        -0.2560198884709673,
+        -0.2671084986168418,
+        -0.2226858637519942
+      ],
+      "pooled_centred_spearman_affected_folds_by_row_type": {
+        "A": {
+          "identical_compound_rows": {
+            "n_rows": 339,
+            "within_fold_centred_spearman": 0.8097255907097711
+          },
+          "other_rows": {
+            "n_rows": 428,
+            "within_fold_centred_spearman": 0.11931272129375407
+          }
+        },
+        "B": {
+          "identical_compound_rows": {
+            "n_rows": 339,
+            "within_fold_centred_spearman": 0.31914519886806497
+          },
+          "other_rows": {
+            "n_rows": 428,
+            "within_fold_centred_spearman": 0.06564766373681251
+          }
+        },
+        "C": {
+          "identical_compound_rows": {
+            "n_rows": 339,
+            "within_fold_centred_spearman": 0.8141584388820461
+          },
+          "other_rows": {
+            "n_rows": 428,
+            "within_fold_centred_spearman": 0.13401709782427906
+          }
+        }
+      }
+    }
+  },
+  "data": "data/development_potency.csv",
+  "seed": 42,
+  "protocol": "LOTO, benchmark eligibility; Spearman on exact test rows, C-index on all test rows"
+}

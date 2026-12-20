@@ -1,0 +1,80 @@
+{
+  "thresholds": {
+    "dc50_nm": 100.0,
+    "dmax_pct": 60.0,
+    "pct_active": 70.0,
+    "pct_inactive": 30.0
+  },
+  "rows_per_source": {
+    "PROTAC-DB (local dump, via data_prep)": 2625,
+    "PROTAC-DB (via Ribes et al. 2024)": 291,
+    "PROTAC-Pedia (via Ribes et al. 2024)": 288
+  },
+  "merge": {
+    "rows_before_dedupe": 4215,
+    "rows_after_dedupe": 3204,
+    "contradictory_replicate_groups": 34,
+    "rows_dropped_as_contradictory": 68
+  },
+  "external_rule_comparable": {
+    "candidate_rows": 579,
+    "external_rows": 33,
+    "external_compounds": 33,
+    "inchikey_overlap_fraction": 0.0,
+    "scaffold_overlap_fraction": 0.060606,
+    "scaffold_disjoint_rows": 31,
+    "scaffold_disjoint_compounds": 31,
+    "positives": 17,
+    "negatives": 16,
+    "qualifies_as_external": true
+  },
+  "external_imported_labels": {
+    "candidate_rows": 10748,
+    "external_rows": 6652,
+    "external_compounds": 5995,
+    "inchikey_overlap_fraction": 0.0,
+    "scaffold_overlap_fraction": 0.034426,
+    "scaffold_disjoint_rows": 6423,
+    "scaffold_disjoint_compounds": 5792,
+    "positives": 5177,
+    "negatives": 1475,
+    "qualifies_as_external": true
+  },
+  "disagreement_rows": 75,
+  "disagreement_groups": 36,
+  "disagreement_rate": 0.023162,
+  "disagreement_contexts_screened": 3238,
+  "novel_chemistry_coverage": {
+    "PROTAC-DB": {
+      "rows": 1216,
+      "compounds": 742,
+      "novel_compounds": 0,
+      "novel_compounds_with_label": 0,
+      "novel_compounds_without_readout": 0
+    },
+    "PROTAC-Pedia": {
+      "rows": 925,
+      "compounds": 910,
+      "novel_compounds": 170,
+      "novel_compounds_with_label": 33,
+      "novel_compounds_without_readout": 137
+    }
+  },
+  "universe_files": {
+    "../_data/protacdb_raw/protac.csv": 6110,
+    "../_data/protacdb_raw/train.csv": 686,
+    "../_data/protacpred/protacdb_raw.csv": 10728,
+    "../_data/protacpred/stan_fine.csv": 1172,
+    "../_data/protacpred/stan_demo.csv": 98,
+    "../_data/protacpred/stan_eval_input.csv": 969,
+    "../_data/protacpred/split_scaffold/train.csv": 1068,
+    "../_data/protacpred/split_scaffold/val.csv": 159,
+    "../_data/protacpred/split_scaffold/test.csv": 109,
+    "../SE3LRF2/webapp/data/train.csv": 1084,
+    "../SE3LRF2/webapp/data/val.csv": 149,
+    "../SE3LRF2/webapp/data/test.csv": 149,
+    "../SE3LRF2/webapp/data/stan_eval_se3lrf.csv": 969
+  },
+  "universe_inchikeys": 10861,
+  "universe_scaffolds": 9476
+}

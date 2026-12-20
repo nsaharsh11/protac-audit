@@ -1,0 +1,61 @@
+{
+  "kind": "build_dataset",
+  "seed": null,
+  "config": {
+    "base": "data/curated_extended.csv",
+    "fallback": "data/curated.csv",
+    "e3_library": "../_data/protacdb_raw/e3_ligand.csv",
+    "warhead_library": "../_data/protacdb_raw/warhead.csv",
+    "depmap_cache": "data/depmap",
+    "out": "data/dataset.csv",
+    "report": "reports/dataset_report.json",
+    "skip_expression": false
+  },
+  "git": {
+    "commit": "9a7b19193153daceb365ecc92e2d1a60b25b745c",
+    "branch": "main",
+    "dirty": true,
+    "dirty_files": [
+      "rc/baselines/headtohead.py",
+      "src/baselines/se3_protacs.py",
+      "src/splits_identity.py",
+      "data/curated_extended.csv",
+      "data/external_holdout.csv",
+      "data/external_holdout_imported_labels.csv",
+      "reports/CORPUS_REPORT.md",
+      "reports/LABEL_SENSITIVITY.md",
+      "reports/corpus_report.json",
+      "reports/cross_source_disagreements.csv",
+      "reports/label_rule_disagreements.csv",
+      "reports/label_sensitivity.json",
+      "src/baselines/render_headtohead.py",
+      "src/build_dataset.py",
+      "src/corpus.py",
+      "src/label_sensitivity.py"
+    ]
+  },
+  "libraries": {
+    "python": "3.12.3",
+    "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "sklearn": "1.10.0",
+    "rdkit": "2026.09.3",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.4.1",
+    "scipy": "1.18.1"
+  },
+  "inputs": {
+    "data/curated_extended.csv": "a68b98bd2584dc95e8a6097f4a78921cc0250ef112841ed9c3d09f41024225b9",
+    "frame:dataset": "ee4ce0b2f2fd3811e04d2363c10718930596efaf9e6a2572a3f802fadd85674a"
+  },
+  "inputs_digest": "db8f9ea0bae15262cdf61b3ed09a4633cf1b11d77b976aef133b72879b9cd1a7",
+  "outputs": {
+    "data/dataset.csv": "0408497145136e4d794ccf5c255d632d438e9a339bebc68979f7db43f7f345fb",
+    "reports/dataset_report.json": "36b10ac2ab9706c6228de9afa2f059c0b281dda1c0d4109c6eb834cea0b95785"
+  },
+  "metrics": {},
+  "notes": null,
+  "started_at": 1797740829.934352,
+  "duration_sec": 32.28
+}

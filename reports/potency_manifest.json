@@ -1,0 +1,56 @@
+{
+  "kind": "potency_benchmark",
+  "seed": 42,
+  "config": {
+    "data": "data/dataset_potency.csv",
+    "protocols": [
+      "random",
+      "scaffold",
+      "publication",
+      "target",
+      "loto"
+    ],
+    "point_models": [
+      "mean",
+      "ridge",
+      "lgbm"
+    ],
+    "n_splits": 5,
+    "seed": 42,
+    "loto_min_rows": 10,
+    "out_prefix": "reports/potency"
+  },
+  "git": {
+    "commit": "6a1a85984e84cb32ead3dd7b4e46e75853967560",
+    "branch": "main",
+    "dirty": true,
+    "dirty_files": [
+      "rc/baselines/render_headtohead.py",
+      "src/corpus.py",
+      "src/label_sensitivity.py",
+      "src/splits_identity.py"
+    ]
+  },
+  "libraries": {
+    "python": "3.12.3",
+    "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "sklearn": "1.10.0",
+    "rdkit": "2026.09.3",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.4.1",
+    "scipy": "1.18.1"
+  },
+  "inputs": {
+    "data/dataset_potency.csv": "420f7ee16cf0a3231e6da05d81d6c8e56a7a40ca753814377f1ac3453e4a727c"
+  },
+  "inputs_digest": "94adb2fe3735f47dd9876ef167c69bd5bbb8809ed51793dbae856d6b3134f445",
+  "outputs": {
+    "reports/potency_summary.csv": "8a0c8ad5fafcb4fe58b0fe11b13bc50644d3c5310a4366a59e3d3278488ca511"
+  },
+  "metrics": {},
+  "notes": null,
+  "started_at": 1797754108.6736145,
+  "duration_sec": 1136.84
+}

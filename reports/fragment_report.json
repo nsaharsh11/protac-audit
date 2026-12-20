@@ -1,0 +1,25 @@
+{
+  "n_rows": 2258,
+  "n_unique_decomposed": 1855,
+  "methods": {
+    "library_both": 1410,
+    "library_partial": 831,
+    "brics": 17
+  },
+  "coverage_any_fragment": 1.0,
+  "coverage_both_binders": 0.6244,
+  "mean_atom_coverage": 0.6681,
+  "previous_coverage_from_old_tables": 0.3627,
+  "validation_vs_known_subset": {
+    "warhead": {
+      "n_comparable": 541,
+      "exact_agreement": 0.7745,
+      "scaffold_agreement": 0.9094
+    },
+    "e3_ligand": {
+      "n_comparable": 802,
+      "exact_agreement": 0.6733,
+      "scaffold_agreement": 0.8579
+    }
+  }
+}

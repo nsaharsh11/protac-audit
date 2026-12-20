@@ -1,0 +1,16 @@
+protocol,fold,n_train,n_test,test_pos_rate,frac_test_smiles_in_train,frac_test_scaffold_in_train,frac_test_warhead_in_train,frac_test_target_in_train,frac_test_cellline_in_train,frac_test_doi_in_train
+random,random_fold0,2125,532,0.4643,0.2932,0.3665,0.9425,0.9821,0.9752,0.9398
+random,random_fold1,2125,532,0.4643,0.3158,0.3891,0.9375,0.9861,0.975,0.953
+random,random_fold2,2126,531,0.4652,0.2787,0.3559,0.9588,0.9842,0.9652,0.9567
+random,random_fold3,2126,531,0.4652,0.3202,0.3917,0.9681,0.9881,0.9845,0.9567
+random,random_fold4,2126,531,0.4652,0.3107,0.3635,0.9081,0.9862,0.9826,0.9492
+target,target_fold0,2125,532,0.5,0.2406,0.2406,0.1442,0.0,0.8996,0.2425
+target,target_fold1,2125,532,0.4305,0.2218,0.2387,0.5401,0.0,0.708,0.3026
+target,target_fold2,2126,531,0.565,0.1638,0.1676,0.3714,0.0,0.7178,0.2072
+target,target_fold3,2126,531,0.3804,0.2015,0.2316,0.3235,0.0,0.8866,0.3183
+target,target_fold4,2126,531,0.4482,0.1695,0.1733,0.1456,0.0,0.452,0.2034
+publication,publication_fold0,2125,532,0.5282,0.0226,0.0526,0.4962,0.78,0.6936,0.0
+publication,publication_fold1,2125,532,0.3966,0.0282,0.0602,0.52,0.7684,0.6264,0.0
+publication,publication_fold2,2126,531,0.5066,0.0697,0.081,0.625,0.8734,0.7354,0.0
+publication,publication_fold3,2126,531,0.4878,0.0678,0.1073,0.472,0.7747,0.7739,0.0
+publication,publication_fold4,2126,531,0.4049,0.032,0.0452,0.4205,0.8093,0.8226,0.0

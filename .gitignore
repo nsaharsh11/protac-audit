@@ -1,0 +1,28 @@
+# Environments
+.venv/
+__pycache__/
+*.py[cod]
+
+# Large downloads -- reproduced by src/celllines.py and src/corpus.py, not vendored
+data/depmap/
+data/raw_downloads/
+*.mol2
+*.pdb
+
+# Run logs
+reports/*_run.log
+
+# The frozen holdout's CONTENTS stay out of git so they cannot be inspected
+# casually during development. data/holdout_ids.json (the row keys + its hash) IS
+# tracked, which is what makes the freeze auditable.
+data/holdout_rows.csv
+
+.DS_Store
+
+# Scratch space for PDF builds -- includes a downloaded pandoc; never commit a vendored binary
+.preprint-scratch/
+/paper/
+
+
+/data/external_holdout*.csv
+/reports/holdout_final.json

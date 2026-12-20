@@ -1,0 +1,51 @@
+# PROTAC-Bench default experiment configuration.
+#
+# Every reported number should be traceable to a config file plus a run manifest
+# (src/manifest.py), not to a shell history. Override on the command line for one-offs;
+# copy this file for an experiment you intend to cite.
+
+data:
+  raw: ../_data/protacdb_raw/protac.csv
+  curated: data/curated.csv
+  development: data/development.csv          # curated minus the frozen holdout
+  holdout_ids: data/holdout_ids.json
+
+labels:
+  # Thresholds define the task. A result that flips when these move needs to be
+  # known by us before a reviewer finds it -- see reports/LABEL_SENSITIVITY.md.
+  dc50_threshold_nm: 100.0
+  dmax_threshold_pct: 60.0
+  pct_active: 70.0
+  pct_inactive: 30.0
+
+holdout:
+  frac: 0.15
+  seed: 20261220
+  grouping: publication          # DOI-disjoint; see src/freeze_holdout.py
+
+splits:
+  n_splits: 5
+  seed: 42
+  protocols: [random, scaffold, warhead, target, e3, publication]
+
+features:
+  morgan_bits: 1024
+  atompair_bits: 1024           # best single fingerprint reported for this task
+  topological_bits: 512
+  fragment_bits: 256
+  use_maccs: true
+  use_fragments: true
+  use_assay_context: true       # cell line + treatment duration
+  use_descriptors: true
+  min_category_count: 5         # rarer categories collapse to __rare__
+
+models:
+  # `majority` must score AUROC 0.500 in every protocol. If it ever doesn't,
+  # the harness is leaking and no other number in the run can be trusted.
+  names: [majority, logreg, lgbm, xgb, mlp]
+  seed: 42
+
+evaluation:
+  threshold_rule: youden        # tuned on an inner split of train, never on test
+  bootstrap_iterations: 1000
+  report_ci: true

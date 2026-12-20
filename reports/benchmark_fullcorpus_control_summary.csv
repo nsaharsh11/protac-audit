@@ -1,0 +1,5 @@
+protocol,model,auroc_mean,auroc_std,auprc_mean,mcc_mean,bal_acc_mean,folds
+random,lgbm,0.8983,0.0105,0.892,0.6418,0.8207,3
+random,majority,0.5,0.0,0.4947,0.0,0.5,3
+target,lgbm,0.6588,0.0702,0.6765,0.2205,0.6049,3
+target,majority,0.5,0.0,0.4947,0.0,0.5,3

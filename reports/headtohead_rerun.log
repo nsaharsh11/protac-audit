@@ -1,0 +1,173 @@
+2026-12-20 11:19:04,616 [INFO] [published] fitting lgbm
+2026-12-20 11:19:04,661 [INFO] e3_ligase: 6 categories kept of 7 (min count 5)
+2026-12-20 11:19:04,665 [INFO] cell_line: 0 categories kept of 0 (min count 5)
+/home/saharsh/pbvenv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+2026-12-20 11:19:20,576 [INFO] featuriser fitted: 3529 features
+2026-12-20 11:19:30,360 [INFO] e3_ligase: 6 categories kept of 7 (min count 5)
+2026-12-20 11:19:30,363 [INFO] cell_line: 0 categories kept of 0 (min count 5)
+/home/saharsh/pbvenv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+2026-12-20 11:19:30,648 [INFO] featuriser fitted: 3529 features
+2026-12-20 11:19:40,215 [INFO] [published] fitting lgbm+protein
+2026-12-20 11:19:40,220 [INFO] e3_ligase: 6 categories kept of 7 (min count 5)
+2026-12-20 11:19:40,223 [INFO] cell_line: 0 categories kept of 0 (min count 5)
+/home/saharsh/pbvenv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+2026-12-20 11:19:40,412 [INFO] featuriser fitted: 3529 features
+2026-12-20 11:19:47,451 [INFO] e3_ligase: 6 categories kept of 7 (min count 5)
+2026-12-20 11:19:47,453 [INFO] cell_line: 0 categories kept of 0 (min count 5)
+/home/saharsh/pbvenv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+2026-12-20 11:19:47,757 [INFO] featuriser fitted: 3529 features
+2026-12-20 11:19:56,399 [INFO] [published] fitting xgb
+2026-12-20 11:19:56,405 [INFO] e3_ligase: 6 categories kept of 7 (min count 5)
+2026-12-20 11:19:56,407 [INFO] cell_line: 0 categories kept of 0 (min count 5)
+/home/saharsh/pbvenv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+2026-12-20 11:19:56,677 [INFO] featuriser fitted: 3529 features
+2026-12-20 11:20:05,634 [INFO] e3_ligase: 6 categories kept of 7 (min count 5)
+2026-12-20 11:20:05,637 [INFO] cell_line: 0 categories kept of 0 (min count 5)
+/home/saharsh/pbvenv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+2026-12-20 11:20:05,956 [INFO] featuriser fitted: 3529 features
+2026-12-20 11:20:14,614 [INFO] [published] fitting xgb+protein
+2026-12-20 11:20:14,622 [INFO] e3_ligase: 6 categories kept of 7 (min count 5)
+2026-12-20 11:20:14,624 [INFO] cell_line: 0 categories kept of 0 (min count 5)
+/home/saharsh/pbvenv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+2026-12-20 11:20:14,853 [INFO] featuriser fitted: 3529 features
+2026-12-20 11:20:22,920 [INFO] e3_ligase: 6 categories kept of 7 (min count 5)
+2026-12-20 11:20:22,923 [INFO] cell_line: 0 categories kept of 0 (min count 5)
+/home/saharsh/pbvenv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+2026-12-20 11:20:23,591 [INFO] featuriser fitted: 3529 features
+2026-12-20 11:20:30,105 [INFO] [published] fitting logreg
+2026-12-20 11:20:30,108 [INFO] e3_ligase: 6 categories kept of 7 (min count 5)
+2026-12-20 11:20:30,110 [INFO] cell_line: 0 categories kept of 0 (min count 5)
+/home/saharsh/pbvenv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+2026-12-20 11:20:30,245 [INFO] featuriser fitted: 3529 features
+/home/saharsh/pbvenv/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+2026-12-20 11:20:41,023 [INFO] e3_ligase: 6 categories kept of 7 (min count 5)
+2026-12-20 11:20:41,030 [INFO] cell_line: 0 categories kept of 0 (min count 5)
+/home/saharsh/pbvenv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+2026-12-20 11:20:41,249 [INFO] featuriser fitted: 3529 features
+/home/saharsh/pbvenv/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+2026-12-20 11:20:54,396 [INFO] [published] fitting logreg+protein
+2026-12-20 11:20:54,401 [INFO] e3_ligase: 6 categories kept of 7 (min count 5)
+2026-12-20 11:20:54,402 [INFO] cell_line: 0 categories kept of 0 (min count 5)
+/home/saharsh/pbvenv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+2026-12-20 11:20:54,578 [INFO] featuriser fitted: 3529 features
+/home/saharsh/pbvenv/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+2026-12-20 11:21:07,716 [INFO] e3_ligase: 6 categories kept of 7 (min count 5)
+2026-12-20 11:21:07,720 [INFO] cell_line: 0 categories kept of 0 (min count 5)
+/home/saharsh/pbvenv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+2026-12-20 11:21:07,976 [INFO] featuriser fitted: 3529 features
+/home/saharsh/pbvenv/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+2026-12-20 11:21:21,426 [INFO] [published] fitting majority
+2026-12-20 11:21:21,430 [INFO] e3_ligase: 6 categories kept of 7 (min count 5)
+2026-12-20 11:21:21,435 [INFO] cell_line: 0 categories kept of 0 (min count 5)
+/home/saharsh/pbvenv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+2026-12-20 11:21:21,605 [INFO] featuriser fitted: 3529 features
+2026-12-20 11:21:21,639 [INFO] e3_ligase: 6 categories kept of 7 (min count 5)
+2026-12-20 11:21:21,640 [INFO] cell_line: 0 categories kept of 0 (min count 5)
+/home/saharsh/pbvenv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+2026-12-20 11:21:21,805 [INFO] featuriser fitted: 3529 features
+2026-12-20 11:21:21,869 [WARNING] identity_fixed: 56 blank-bin rows inherited their target's measured bin (90-100=49, 60-90=7) instead of being filed as novel
+2026-12-20 11:23:46,085 [INFO] [identity] fitting lgbm
+2026-12-20 11:23:46,089 [INFO] e3_ligase: 5 categories kept of 7 (min count 5)
+2026-12-20 11:23:46,091 [INFO] cell_line: 0 categories kept of 0 (min count 5)
+/home/saharsh/pbvenv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+2026-12-20 11:23:46,866 [INFO] featuriser fitted: 3528 features
+2026-12-20 11:23:52,050 [INFO] e3_ligase: 6 categories kept of 7 (min count 5)
+2026-12-20 11:23:52,052 [INFO] cell_line: 0 categories kept of 0 (min count 5)
+/home/saharsh/pbvenv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+2026-12-20 11:23:52,201 [INFO] featuriser fitted: 3529 features
+2026-12-20 11:23:58,732 [INFO] [identity] fitting lgbm+protein
+2026-12-20 11:23:58,735 [INFO] e3_ligase: 5 categories kept of 7 (min count 5)
+2026-12-20 11:23:58,737 [INFO] cell_line: 0 categories kept of 0 (min count 5)
+/home/saharsh/pbvenv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+2026-12-20 11:23:58,860 [INFO] featuriser fitted: 3528 features
+2026-12-20 11:24:04,115 [INFO] e3_ligase: 6 categories kept of 7 (min count 5)
+2026-12-20 11:24:04,116 [INFO] cell_line: 0 categories kept of 0 (min count 5)
+/home/saharsh/pbvenv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+2026-12-20 11:24:04,268 [INFO] featuriser fitted: 3529 features
+2026-12-20 11:24:10,403 [INFO] [identity] fitting xgb
+2026-12-20 11:24:10,406 [INFO] e3_ligase: 5 categories kept of 7 (min count 5)
+2026-12-20 11:24:10,408 [INFO] cell_line: 0 categories kept of 0 (min count 5)
+/home/saharsh/pbvenv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+2026-12-20 11:24:10,525 [INFO] featuriser fitted: 3528 features
+2026-12-20 11:24:16,121 [INFO] e3_ligase: 6 categories kept of 7 (min count 5)
+2026-12-20 11:24:16,123 [INFO] cell_line: 0 categories kept of 0 (min count 5)
+/home/saharsh/pbvenv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+2026-12-20 11:24:16,278 [INFO] featuriser fitted: 3529 features
+2026-12-20 11:24:22,706 [INFO] [identity] fitting xgb+protein
+2026-12-20 11:24:22,710 [INFO] e3_ligase: 5 categories kept of 7 (min count 5)
+2026-12-20 11:24:22,711 [INFO] cell_line: 0 categories kept of 0 (min count 5)
+/home/saharsh/pbvenv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+2026-12-20 11:24:22,836 [INFO] featuriser fitted: 3528 features
+2026-12-20 11:24:28,754 [INFO] e3_ligase: 6 categories kept of 7 (min count 5)
+2026-12-20 11:24:28,755 [INFO] cell_line: 0 categories kept of 0 (min count 5)
+/home/saharsh/pbvenv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+2026-12-20 11:24:28,921 [INFO] featuriser fitted: 3529 features
+2026-12-20 11:24:35,731 [INFO] [identity] fitting logreg
+2026-12-20 11:24:35,734 [INFO] e3_ligase: 5 categories kept of 7 (min count 5)
+2026-12-20 11:24:35,736 [INFO] cell_line: 0 categories kept of 0 (min count 5)
+/home/saharsh/pbvenv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+2026-12-20 11:24:35,861 [INFO] featuriser fitted: 3528 features
+/home/saharsh/pbvenv/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+2026-12-20 11:24:46,977 [INFO] e3_ligase: 6 categories kept of 7 (min count 5)
+2026-12-20 11:24:46,988 [INFO] cell_line: 0 categories kept of 0 (min count 5)
+/home/saharsh/pbvenv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+2026-12-20 11:24:47,188 [INFO] featuriser fitted: 3529 features
+/home/saharsh/pbvenv/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+2026-12-20 11:25:01,333 [INFO] [identity] fitting logreg+protein
+2026-12-20 11:25:01,347 [INFO] e3_ligase: 5 categories kept of 7 (min count 5)
+2026-12-20 11:25:01,349 [INFO] cell_line: 0 categories kept of 0 (min count 5)
+/home/saharsh/pbvenv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+2026-12-20 11:25:01,514 [INFO] featuriser fitted: 3528 features
+/home/saharsh/pbvenv/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+2026-12-20 11:25:11,832 [INFO] e3_ligase: 6 categories kept of 7 (min count 5)
+2026-12-20 11:25:11,835 [INFO] cell_line: 0 categories kept of 0 (min count 5)
+/home/saharsh/pbvenv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+2026-12-20 11:25:12,033 [INFO] featuriser fitted: 3529 features
+/home/saharsh/pbvenv/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+2026-12-20 11:25:23,738 [INFO] [identity] fitting majority
+2026-12-20 11:25:23,743 [INFO] e3_ligase: 5 categories kept of 7 (min count 5)
+2026-12-20 11:25:23,745 [INFO] cell_line: 0 categories kept of 0 (min count 5)
+/home/saharsh/pbvenv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+2026-12-20 11:25:23,897 [INFO] featuriser fitted: 3528 features
+2026-12-20 11:25:23,933 [INFO] e3_ligase: 6 categories kept of 7 (min count 5)
+2026-12-20 11:25:23,935 [INFO] cell_line: 0 categories kept of 0 (min count 5)
+/home/saharsh/pbvenv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+2026-12-20 11:25:24,080 [INFO] featuriser fitted: 3529 features
+2026-12-20 11:25:24,134 [WARNING] identity_fixed: 18 blank-bin rows inherited their target's measured bin (60-90=12, 90-100=6) instead of being filed as novel
+2026-12-20 11:27:30,294 [INFO] wrote reports/headtohead.json

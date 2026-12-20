@@ -1,0 +1,95 @@
+{
+  "source": "reports\\applicability_rows.csv",
+  "pred_col": "pred_aft_censored",
+  "min_rows_each_kind": 5,
+  "identical_threshold": 0.99999,
+  "n_rows": 1213,
+  "n_identical": 343,
+  "pooled": {
+    "identical": {
+      "n": 343,
+      "rho": 0.828011077675143
+    },
+    "novel": {
+      "n": 870,
+      "rho": 0.24036129471732937
+    },
+    "gap": 0.5876497829578137
+  },
+  "within_target": {
+    "n_targets": 7,
+    "mean_rho_identical": 0.49819708768594767,
+    "mean_rho_novel": 0.3765443147282154,
+    "mean_delta": 0.12165277295773237,
+    "n_delta_positive": 4,
+    "per_target": [
+      {
+        "target_uniprot": "O15379",
+        "n_identical": 5,
+        "n_novel": 8,
+        "rho_identical": 0.9,
+        "rho_novel": 0.7619,
+        "delta": 0.1381
+      },
+      {
+        "target_uniprot": "O60885",
+        "n_identical": 24,
+        "n_novel": 94,
+        "rho_identical": 0.4329,
+        "rho_novel": 0.2628,
+        "delta": 0.17
+      },
+      {
+        "target_uniprot": "P42229",
+        "n_identical": 11,
+        "n_novel": 20,
+        "rho_identical": 0.041,
+        "rho_novel": 0.2631,
+        "delta": -0.2221
+      },
+      {
+        "target_uniprot": "Q00534",
+        "n_identical": 24,
+        "n_novel": 20,
+        "rho_identical": 0.6265,
+        "rho_novel": 0.7104,
+        "delta": -0.0839
+      },
+      {
+        "target_uniprot": "Q07817",
+        "n_identical": 5,
+        "n_novel": 28,
+        "rho_identical": 0.0513,
+        "rho_novel": 0.4561,
+        "delta": -0.4048
+      },
+      {
+        "target_uniprot": "Q9BY41",
+        "n_identical": 7,
+        "n_novel": 7,
+        "rho_identical": 0.5357,
+        "rho_novel": -0.3424,
+        "delta": 0.8781
+      },
+      {
+        "target_uniprot": "Q9UBN7",
+        "n_identical": 5,
+        "n_novel": 8,
+        "rho_identical": 0.9,
+        "rho_novel": 0.5238,
+        "delta": 0.3762
+      }
+    ]
+  },
+  "target_size_confound": {
+    "n_targets_majority_identical": 13,
+    "n_targets_no_identical": 17,
+    "median_rows_majority_identical": 19.0,
+    "median_rows_no_identical": 21.0,
+    "mannwhitney_p": 0.659629832914471
+  },
+  "label_spread": {
+    "sd_identical": 1.2663499699615641,
+    "sd_novel": 1.163646190990032
+  }
+}

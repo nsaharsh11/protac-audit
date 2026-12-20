@@ -1,0 +1,25 @@
+{
+  "n_rows": 3204,
+  "dc50": {
+    "n_usable": 2112,
+    "n_invalid_dropped": 3,
+    "n_exact": 1846,
+    "n_right_censored": 215,
+    "n_left_censored": 51,
+    "censored_fraction_of_usable": 0.1259
+  },
+  "pdc50": {
+    "n": 1846,
+    "min": 4.0,
+    "median": 7.4214,
+    "max": 11.0,
+    "std": 1.1881
+  },
+  "dmax": {
+    "n_usable": 1200,
+    "n_impossible_dropped": 7,
+    "median": 0.86
+  },
+  "both_pdc50_and_dmax": 918,
+  "note": "Censored rows carry interval bounds and no point estimate. Any model or metric restricted to `pdc50` silently drops 266 censored rows and biases the remainder toward potent compounds."
+}

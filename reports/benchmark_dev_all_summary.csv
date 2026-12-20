@@ -1,0 +1,13 @@
+protocol,model,auroc_mean,auroc_std,auprc_mean,mcc_mean,bal_acc_mean,folds
+e3,lgbm,0.6065,0.0713,0.6134,0.1204,0.5227,2
+e3,majority,0.5,0.0,0.4978,0.0,0.5,2
+publication,lgbm,0.702,0.0607,0.6919,0.292,0.6397,5
+publication,majority,0.5,0.0,0.4947,0.0,0.5,5
+random,lgbm,0.9134,0.0064,0.9063,0.6772,0.8381,5
+random,majority,0.5,0.0,0.4947,0.0,0.5,5
+scaffold,lgbm,0.8856,0.0248,0.8749,0.5911,0.7916,5
+scaffold,majority,0.5,0.0,0.4947,0.0,0.5,5
+target,lgbm,0.7305,0.0664,0.747,0.3096,0.6489,5
+target,majority,0.5,0.0,0.4946,0.0,0.5,5
+warhead,lgbm,0.8588,0.0305,0.8542,0.5684,0.7828,5
+warhead,majority,0.5,0.0,0.4947,0.0,0.5,5
